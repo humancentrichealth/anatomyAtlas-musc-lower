@@ -1,0 +1,9 @@
+{
+  "job": "MUSC-LOWER",
+  "assetId": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Bilateral registered pelvic, thigh, crural, dorsal foot and four plantar-layer musculature. Separate patellar and retromalleolar synovial spaces, and an occupied intermediate plantar compartment.",
+  "openScope": "Synthetic adult teaching anatomy. The separately selectable osseous overlay provides same-frame surface landmarks and finite chart clearances, with exact soleus\u2013Achilles shared geometry. The 56 field represents the complete supporting muscular/fascial envelope and registered synovial regions. The primary inline mesh preserves resolved individual muscular, fasciotendinous and synovial geometry. The suprapatellar regional view closes its measured finite field outside the selected plane; its communication with the remaining knee joint varies and the complete joint is beyond this crop. The two plantar donor regions remain filled in life; the separate exposed interfaces depict teaching removal. Gait poses are geometric with model limits and no clinical load calibration.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave77\\musc-lower-complete-foot-r3"
+}

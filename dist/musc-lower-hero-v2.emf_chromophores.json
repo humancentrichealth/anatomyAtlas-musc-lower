@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "quadriceps_femoris",
+  "tissue_profile": "muscular",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6767,
+      0.445,
+      0.4085
+    ],
+    "p10_srgb": [
+      0.498,
+      0.2353,
+      0.2039
+    ],
+    "p90_srgb": [
+      0.8235,
+      0.702,
+      0.6824
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.4124,
+    "deoxyhemoglobin_fraction": 0.0727,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0448,
+    "melanin_lipofuscin_fraction": 0.1132,
+    "water_collagen_scattering_fraction": 0.4754
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

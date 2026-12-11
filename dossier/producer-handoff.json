@@ -1,0 +1,4017 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "MUSC-LOWER",
+  "assetId": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3",
+  "producer": "w77-p4-musc-lower-pelvis-to-intrinsic-foot",
+  "scope": "Bilateral registered pelvic, thigh, crural, dorsal foot and four plantar-layer musculature. Separate patellar and retromalleolar synovial spaces, and an occupied intermediate plantar compartment.",
+  "openScope": "Synthetic adult teaching anatomy. The separately selectable osseous overlay provides same-frame surface landmarks and finite chart clearances, with exact soleus–Achilles shared geometry. The 56 field represents the complete supporting muscular/fascial envelope and registered synovial regions. The primary inline mesh preserves resolved individual muscular, fasciotendinous and synovial geometry. The suprapatellar regional view closes its measured finite field outside the selected plane; its communication with the remaining knee joint varies and the complete joint is beyond this crop. The two plantar donor regions remain filled in life; the separate exposed interfaces depict teaching removal. Gait poses are geometric with model limits and no clinical load calibration.",
+  "selection": {
+    "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/selection.json",
+    "sha256": "684798236046b78262c9166d97b01391367e52a8b85b90a6c7cc8056fc1e1685",
+    "bytes": 8379
+  },
+  "selectionSha256": "684798236046b78262c9166d97b01391367e52a8b85b90a6c7cc8056fc1e1685",
+  "memberKey": "outputs/female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2.10d",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#suprapatellar-infrapatellar-synovial-bursa-lumen": {
+      "mode": "enclosed-regional",
+      "member": "outputs/sections/offset-axial-right-suprapatellar-recess.json",
+      "sourceSha256": "d38e50390d626b5a67d9c3d2dedbc8b8cb1b095e4f9cca6f0cd471592be638cf",
+      "genuineLumenTriangles": 4526,
+      "qualifiedBilateralSections": {
+        "offset-axial-right-suprapatellar-recess": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.526
+          ],
+          "key": "suprapatellar-recess",
+          "anchors": [
+            [
+              -0.114,
+              0.526,
+              0.023
+            ]
+          ],
+          "mode": "enclosed-model-recess",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-right-b/export/suprapatellar-recess.10d",
+            "sha256": "d38e50390d626b5a67d9c3d2dedbc8b8cb1b095e4f9cca6f0cd471592be638cf",
+            "bytes": 249280
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-right-b/export/suprapatellar-recess.sdfb",
+            "sha256": "d17a471a1723430d4bc20c4dc239314b5b7eb4517d29e46e5c3de7aadd88817b",
+            "bytes": 228160
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-right-b/export/sections/offset-axial-right-suprapatellar-recess.json",
+            "sha256": "8a031c67443b97fc7067c3058915b92ba1b066083d0384b3f26650860393fd18",
+            "bytes": 1437
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-suprapatellar-recess-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-suprapatellar-recess-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#suprapatellar-infrapatellar-synovial-bursa-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-right-suprapatellar-recess.json",
+          "genuineLumenTriangles": 4526,
+          "unqualifiedLumenTriangles": 0,
+          "fieldRoute": {
+            "role": "enclosed-model-recess",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-right-b/export/suprapatellar-recess.sdfb",
+              "sha256": "d17a471a1723430d4bc20c4dc239314b5b7eb4517d29e46e5c3de7aadd88817b",
+              "bytes": 228160
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              -0.11354362079873681,
+              0.5274010586435907,
+              0.023165341233834624
+            ],
+            "anchorPhiM": 0.0029933196492493153,
+            "positiveVisitedNodes": 13462,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "d38e50390d626b5a67d9c3d2dedbc8b8cb1b095e4f9cca6f0cd471592be638cf",
+            "fieldSha256": "d17a471a1723430d4bc20c4dc239314b5b7eb4517d29e46e5c3de7aadd88817b",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.526
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              161.34046189445004
+            ],
+            "rawTissueTriangles": 3200,
+            "rawLumenTriangles": 4526,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 4526,
+                "classifications": {
+                  "genuine": 4526
+                },
+                "exactContourCentroids": 4526,
+                "exactCentroidAreaMm2": 159.66840591613573,
+                "nativeAreaMm2": 159.66840592,
+                "centreMm": [
+                  -113.9998,
+                  526.00002,
+                  23.16972
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.526
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.494
+          }
+        },
+        "offset-axial-right-deep-infrapatellar-bursa": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.455
+          ],
+          "key": "deep-infrapatellar-bursa",
+          "anchors": [
+            [
+              -0.11370000000000001,
+              0.455,
+              0.0262
+            ]
+          ],
+          "mode": "enclosed-model-recess",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-right-b/export/deep-infrapatellar-bursa.10d",
+            "sha256": "13f2ac04e964147c2e1fe471e3aaa3208e6c4c5bda39fefd44a2105fb6682b32",
+            "bytes": 228544
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-right-b/export/deep-infrapatellar-bursa.sdfb",
+            "sha256": "5b2adb315ee935256005d2e43af74fab265bb3fa61f16c7cb4f34fef4b3bb585",
+            "bytes": 207424
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-right-b/export/sections/offset-axial-right-deep-infrapatellar-bursa.json",
+            "sha256": "07f7f4cddf909080d6a6819dc47f8167716432dea20469a30461bda8a9d343cb",
+            "bytes": 1444
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-deep-infrapatellar-bursa-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-deep-infrapatellar-bursa-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#suprapatellar-infrapatellar-synovial-bursa-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-right-deep-infrapatellar-bursa.json",
+          "genuineLumenTriangles": 3834,
+          "unqualifiedLumenTriangles": 0,
+          "fieldRoute": {
+            "role": "enclosed-model-recess",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-right-b/export/deep-infrapatellar-bursa.sdfb",
+              "sha256": "5b2adb315ee935256005d2e43af74fab265bb3fa61f16c7cb4f34fef4b3bb585",
+              "bytes": 207424
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              -0.11332873022183776,
+              0.4559351045754738,
+              0.026355233509093523
+            ],
+            "anchorPhiM": 0.00251580192707479,
+            "positiveVisitedNodes": 9788,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "13f2ac04e964147c2e1fe471e3aaa3208e6c4c5bda39fefd44a2105fb6682b32",
+            "fieldSha256": "5b2adb315ee935256005d2e43af74fab265bb3fa61f16c7cb4f34fef4b3bb585",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.455
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              103.47672753729964
+            ],
+            "rawTissueTriangles": 3228,
+            "rawLumenTriangles": 3834,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 3834,
+                "classifications": {
+                  "genuine": 3834
+                },
+                "exactContourCentroids": 3834,
+                "exactCentroidAreaMm2": 102.27657652755323,
+                "nativeAreaMm2": 102.27657653,
+                "centreMm": [
+                  -113.69947,
+                  455.00001,
+                  26.3695
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.455
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.42300000000000004
+          }
+        },
+        "offset-axial-left-suprapatellar-recess": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.5267081662159147
+          ],
+          "key": "suprapatellar-recess",
+          "anchors": [
+            [
+              0.11702148483032307,
+              0.5267081662159147,
+              0.022644556239172456
+            ]
+          ],
+          "mode": "enclosed-model-recess",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-left-b/export/suprapatellar-recess.10d",
+            "sha256": "1c09bf1928a9bdb66814d530a107347e9f8d5e31482db63f4c333e6df952ac72",
+            "bytes": 249280
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-left-b/export/suprapatellar-recess.sdfb",
+            "sha256": "6003cac2a1561eb9e12c990e406f3003aded9030e20dd9c6277e9db2b9b8d22c",
+            "bytes": 228160
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-left-b/export/sections/offset-axial-left-suprapatellar-recess.json",
+            "sha256": "cd242c661a8a204db0364635ce96f31c861c2d2961b1014daa8be7cf67d21428",
+            "bytes": 1448
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-suprapatellar-recess-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-suprapatellar-recess-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#suprapatellar-infrapatellar-synovial-bursa-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-left-suprapatellar-recess.json",
+          "genuineLumenTriangles": 4494,
+          "unqualifiedLumenTriangles": 0,
+          "fieldRoute": {
+            "role": "enclosed-model-recess",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-left-b/export/suprapatellar-recess.sdfb",
+              "sha256": "6003cac2a1561eb9e12c990e406f3003aded9030e20dd9c6277e9db2b9b8d22c",
+              "bytes": 228160
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              0.11748208571225405,
+              0.5253030172316357,
+              0.022482092055724934
+            ],
+            "anchorPhiM": 0.0029279752634465694,
+            "positiveVisitedNodes": 13347,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "1c09bf1928a9bdb66814d530a107347e9f8d5e31482db63f4c333e6df952ac72",
+            "fieldSha256": "6003cac2a1561eb9e12c990e406f3003aded9030e20dd9c6277e9db2b9b8d22c",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.5267081662159147
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              160.00747920144977
+            ],
+            "rawTissueTriangles": 3184,
+            "rawLumenTriangles": 4494,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 4494,
+                "classifications": {
+                  "genuine": 4494
+                },
+                "exactContourCentroids": 4494,
+                "exactCentroidAreaMm2": 158.51395236300692,
+                "nativeAreaMm2": 158.51395236,
+                "centreMm": [
+                  117.02177,
+                  526.70819,
+                  22.81131
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.5267081662159147
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.4947081662159146
+          }
+        },
+        "offset-axial-left-deep-infrapatellar-bursa": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.4556937012452316
+          ],
+          "key": "deep-infrapatellar-bursa",
+          "anchors": [
+            [
+              0.11673073114997388,
+              0.4556937012452316,
+              0.025728265350973823
+            ]
+          ],
+          "mode": "enclosed-model-recess",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-left-b/export/deep-infrapatellar-bursa.10d",
+            "sha256": "9c26732e1c8a937eb71a43d54b02a46c6591ed06f83ac09e2dd6b00660bcd88c",
+            "bytes": 228544
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-left-b/export/deep-infrapatellar-bursa.sdfb",
+            "sha256": "9ebad5fa9663731258fb69c403007bd1b6141e57383794be10198dc0695d096d",
+            "bytes": 207424
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-left-b/export/sections/offset-axial-left-deep-infrapatellar-bursa.json",
+            "sha256": "4bb913bda387083e9ed064ab6fd7233bcf2e90c6716ec54269a14a611058afe2",
+            "bytes": 1455
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-deep-infrapatellar-bursa-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-deep-infrapatellar-bursa-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#suprapatellar-infrapatellar-synovial-bursa-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-left-deep-infrapatellar-bursa.json",
+          "genuineLumenTriangles": 3802,
+          "unqualifiedLumenTriangles": 0,
+          "fieldRoute": {
+            "role": "enclosed-model-recess",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-bursa-left-b/export/deep-infrapatellar-bursa.sdfb",
+              "sha256": "9ebad5fa9663731258fb69c403007bd1b6141e57383794be10198dc0695d096d",
+              "bytes": 207424
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              0.11635390453739092,
+              0.45475484512280673,
+              0.025575085572199896
+            ],
+            "anchorPhiM": 0.0024472905788570642,
+            "positiveVisitedNodes": 9737,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "9c26732e1c8a937eb71a43d54b02a46c6591ed06f83ac09e2dd6b00660bcd88c",
+            "fieldSha256": "9ebad5fa9663731258fb69c403007bd1b6141e57383794be10198dc0695d096d",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.4556937012452316
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              102.96612299975027
+            ],
+            "rawTissueTriangles": 3220,
+            "rawLumenTriangles": 3802,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 3802,
+                "classifications": {
+                  "genuine": 3802
+                },
+                "exactContourCentroids": 3802,
+                "exactCentroidAreaMm2": 101.90504897723135,
+                "nativeAreaMm2": 101.90504898,
+                "centreMm": [
+                  116.73143,
+                  455.69369,
+                  25.89419
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.4556937012452316
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.42369370124523165
+          }
+        }
+      },
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/physical-targets-final.json",
+        "sha256": "ca68d09c09eb6b76c78f37add03bd7346cf1ee5b26d2aa224211c6ca0577ef5b",
+        "bytes": 72201
+      }
+    },
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#tarsal-tunnel-retromalleolar-tendon-sheath-lumen": {
+      "mode": "enclosed-regional",
+      "member": "outputs/sections/offset-axial-right-tibialis-posterior-sheath.json",
+      "sourceSha256": "ecdb51650d605a996a0d5ce1add0fbda30dfd4ed0fec51e6353dc9fce2043b1f",
+      "genuineLumenTriangles": 974,
+      "qualifiedBilateralSections": {
+        "offset-axial-right-tibialis-posterior-sheath": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.0825
+          ],
+          "key": "tibialis-posterior",
+          "anchors": [
+            [
+              -0.09140654398373196,
+              0.08591150909395473,
+              0.009845072739350591
+            ],
+            [
+              -0.09112344836019227,
+              0.08638224841331717,
+              0.010496477502667731
+            ],
+            [
+              -0.0906645986141164,
+              0.08683588985005883,
+              0.011066353065312649
+            ],
+            [
+              -0.09005025024795732,
+              0.0872499542474735,
+              0.011525688575652383
+            ],
+            [
+              -0.08930911431700649,
+              0.08760292897505617,
+              0.011849621679468559
+            ],
+            [
+              -0.08847793871362855,
+              0.08787559832327059,
+              0.012019398136710411
+            ],
+            [
+              -0.0876,
+              0.08805267495114656,
+              0.012024465460801416
+            ],
+            [
+              -0.08672225158178579,
+              0.08812435882287302,
+              0.011864034689052685
+            ],
+            [
+              -0.08589154118041642,
+              0.08808729556959635,
+              0.011547409226119004
+            ],
+            [
+              -0.08515089172655581,
+              0.08794460171890828,
+              0.011092867595074517
+            ],
+            [
+              -0.08453679015232943,
+              0.08770506651673453,
+              0.010525566251460353
+            ],
+            [
+              -0.0840778007534698,
+              0.08738196199545552,
+              0.009875239033206034
+            ],
+            [
+              -0.08379419240316897,
+              0.08699188340275013,
+              0.009174259675980699
+            ],
+            [
+              -0.08369804934330743,
+              0.08655382469287129,
+              0.00845622400238421
+            ],
+            [
+              -0.08379345601626803,
+              0.08608849090604527,
+              0.00775492726064941
+            ],
+            [
+              -0.08407655163980772,
+              0.08561775158668283,
+              0.007103522497332268
+            ],
+            [
+              -0.08453540138588361,
+              0.08516411014994117,
+              0.00653364693468735
+            ],
+            [
+              -0.0851497497520427,
+              0.08475004575252648,
+              0.006074311424347615
+            ],
+            [
+              -0.08589088568299352,
+              0.08439707102494381,
+              0.005750378320531446
+            ],
+            [
+              -0.08672206128637144,
+              0.08412440167672941,
+              0.005580601863289594
+            ],
+            [
+              -0.0876,
+              0.08394732504885344,
+              0.005575534539198591
+            ],
+            [
+              -0.08847774841821421,
+              0.083875641177127,
+              0.005735965310947312
+            ],
+            [
+              -0.08930845881958357,
+              0.08391270443040366,
+              0.0060525907738809975
+            ],
+            [
+              -0.0900491082734442,
+              0.08405539828109172,
+              0.0065071324049254895
+            ],
+            [
+              -0.09066320984767057,
+              0.08429493348326547,
+              0.007074433748539654
+            ],
+            [
+              -0.0911221992465302,
+              0.0846180380045445,
+              0.007724760966793968
+            ],
+            [
+              -0.09140580759683102,
+              0.08500811659724984,
+              0.0084257403240193
+            ],
+            [
+              -0.09150195065669256,
+              0.08544617530712872,
+              0.009143775997615792
+            ]
+          ],
+          "mode": "enclosed-separate-tendon-sheath",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/tibialis-posterior.10d",
+            "sha256": "ecdb51650d605a996a0d5ce1add0fbda30dfd4ed0fec51e6353dc9fce2043b1f",
+            "bytes": 174272
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/tibialis-posterior.sdfb",
+            "sha256": "2e58673bb95894d21e188387fe32b0643aca0a92f02aaca75695a8b13742522f",
+            "bytes": 149824
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/sections/offset-axial-right-tibialis-posterior-sheath.json",
+            "sha256": "06e432893b4397373e4cb82241c73852c0037e7466bb67425306c6a43b2dd00c",
+            "bytes": 1453
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-tibialis-posterior-registered-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-tibialis-posterior-registered-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#tarsal-tunnel-retromalleolar-tendon-sheath-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-right-tibialis-posterior-sheath.json",
+          "genuineLumenTriangles": 974,
+          "unqualifiedLumenTriangles": 14,
+          "fieldRoute": {
+            "role": "enclosed-separate-tendon-sheath",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/tibialis-posterior.sdfb",
+              "sha256": "2e58673bb95894d21e188387fe32b0643aca0a92f02aaca75695a8b13742522f",
+              "bytes": 149824
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              -0.08916319266427308,
+              0.0831981660448946,
+              0.0066830707946792245
+            ],
+            "anchorPhiM": 0.0006533882115036249,
+            "positiveVisitedNodes": 2062,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "ecdb51650d605a996a0d5ce1add0fbda30dfd4ed0fec51e6353dc9fce2043b1f",
+            "fieldSha256": "2e58673bb95894d21e188387fe32b0643aca0a92f02aaca75695a8b13742522f",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.0825
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              79.48340285790002
+            ],
+            "rawTissueTriangles": 3018,
+            "rawLumenTriangles": 988,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 978,
+                "classifications": {
+                  "genuine": 964,
+                  "outside-local": 14
+                },
+                "exactContourCentroids": 964,
+                "exactCentroidAreaMm2": 37.892187311811334,
+                "nativeAreaMm2": 37.90257181,
+                "centreMm": [
+                  -86.57086,
+                  82.5,
+                  11.29084
+                ]
+              },
+              {
+                "triangles": 10,
+                "classifications": {
+                  "genuine": 10
+                },
+                "exactContourCentroids": 10,
+                "exactCentroidAreaMm2": 0.02712325207140931,
+                "nativeAreaMm2": 0.02712325,
+                "centreMm": [
+                  -87.40698,
+                  82.5,
+                  5.95017
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.0825
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.0505
+          }
+        },
+        "offset-axial-right-flexor-digitorum-longus-sheath": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.086
+          ],
+          "key": "flexor-digitorum-longus",
+          "anchors": [
+            [
+              -0.08441619067048486,
+              0.08967748789726256,
+              -0.005085488863042927
+            ],
+            [
+              -0.08416645088658517,
+              0.09005746919454705,
+              -0.004470491651725132
+            ],
+            [
+              -0.08375669719271969,
+              0.09041693346576185,
+              -0.0039181802177160096
+            ],
+            [
+              -0.0832047258160468,
+              0.09073720920255414,
+              -0.003457835603127152
+            ],
+            [
+              -0.08253713891034078,
+              0.09100073166352632,
+              -0.003115327747096725
+            ],
+            [
+              -0.08178868334698183,
+              0.0911925849008196,
+              -0.0029105598708232183
+            ],
+            [
+              -0.08100000000000002,
+              0.0913020934873918,
+              -0.002855096944818316
+            ],
+            [
+              -0.0802140502677592,
+              0.09132389497746032,
+              -0.00295091732406371
+            ],
+            [
+              -0.07947228731291323,
+              0.09125810933452508,
+              -0.003190770153375045
+            ],
+            [
+              -0.07881171817258409,
+              0.0911096966058145,
+              -0.003559785873040514
+            ],
+            [
+              -0.078263325847962,
+              0.09088744149244567,
+              -0.004037501182711919
+            ],
+            [
+              -0.07785157589331135,
+              0.09060299023091158,
+              -0.004599609230978111
+            ],
+            [
+              -0.07759444265126399,
+              0.09027013779602748,
+              -0.005219188414445816
+            ],
+            [
+              -0.07750349757572608,
+              0.08990436209402634,
+              -0.005867493293745483
+            ],
+            [
+              -0.07758380932951515,
+              0.08952251210273746,
+              -0.006514511136957078
+            ],
+            [
+              -0.07783354911341483,
+              0.08914253080545295,
+              -0.007129508348274877
+            ],
+            [
+              -0.07824330280728031,
+              0.08878306653423815,
+              -0.007681819782283996
+            ],
+            [
+              -0.0787952741839532,
+              0.08846279079744589,
+              -0.008142164396872856
+            ],
+            [
+              -0.07946286108965919,
+              0.08819926833647371,
+              -0.008484672252903282
+            ],
+            [
+              -0.08021131665301817,
+              0.08800741509918042,
+              -0.008689440129176787
+            ],
+            [
+              -0.08100000000000002,
+              0.0878979065126082,
+              -0.008744903055181686
+            ],
+            [
+              -0.08178594973224082,
+              0.08787610502253967,
+              -0.008649082675936292
+            ],
+            [
+              -0.08252771268708678,
+              0.08794189066547493,
+              -0.008409229846624955
+            ],
+            [
+              -0.08318828182741592,
+              0.08809030339418551,
+              -0.008040214126959485
+            ],
+            [
+              -0.083736674152038,
+              0.08831255850755435,
+              -0.007562498817288077
+            ],
+            [
+              -0.08414842410668866,
+              0.08859700976908844,
+              -0.007000390769021885
+            ],
+            [
+              -0.08440555734873603,
+              0.08892986220397253,
+              -0.006380811585554183
+            ],
+            [
+              -0.08449650242427392,
+              0.08929563790597367,
+              -0.005732506706254513
+            ]
+          ],
+          "mode": "enclosed-separate-tendon-sheath",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/flexor-digitorum-longus.10d",
+            "sha256": "ada768c245a293961a3fa80936a067dd57f4097a4664bba6edbc41c05e72fb2c",
+            "bytes": 171968
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/flexor-digitorum-longus.sdfb",
+            "sha256": "165faff3a9f7be02a44f63208f831b8edc79b5ec4441cc497228d29dac804161",
+            "bytes": 147520
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/sections/offset-axial-right-flexor-digitorum-longus-sheath.json",
+            "sha256": "ebe0770c7af1ae98d50a6bb7c3cd5b9ba77d9fd289d5510bb4b1e8a7f94a8695",
+            "bytes": 1462
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-flexor-digitorum-longus-registered-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-flexor-digitorum-longus-registered-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#tarsal-tunnel-retromalleolar-tendon-sheath-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-right-flexor-digitorum-longus-sheath.json",
+          "genuineLumenTriangles": 947,
+          "unqualifiedLumenTriangles": 1,
+          "fieldRoute": {
+            "role": "enclosed-separate-tendon-sheath",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/flexor-digitorum-longus.sdfb",
+              "sha256": "165faff3a9f7be02a44f63208f831b8edc79b5ec4441cc497228d29dac804161",
+              "bytes": 147520
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              -0.0844553179340437,
+              0.08912556944414973,
+              -0.006221718154847622
+            ],
+            "anchorPhiM": 0.0006579230539500713,
+            "positiveVisitedNodes": 1957,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "ada768c245a293961a3fa80936a067dd57f4097a4664bba6edbc41c05e72fb2c",
+            "fieldSha256": "165faff3a9f7be02a44f63208f831b8edc79b5ec4441cc497228d29dac804161",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.086
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              65.4230240312999
+            ],
+            "rawTissueTriangles": 2720,
+            "rawLumenTriangles": 948,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 948,
+                "classifications": {
+                  "genuine": 947,
+                  "outside-local": 1
+                },
+                "exactContourCentroids": 947,
+                "exactCentroidAreaMm2": 34.27512907616259,
+                "nativeAreaMm2": 34.28461661,
+                "centreMm": [
+                  -80.01601,
+                  86.0,
+                  -3.1113
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.086
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.05399999999999999
+          }
+        },
+        "offset-axial-right-flexor-hallucis-longus-sheath": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.0875
+          ],
+          "key": "flexor-hallucis-longus",
+          "anchors": [
+            [
+              -0.09595872750562665,
+              0.09054102435618397,
+              -0.011485696910996459
+            ],
+            [
+              -0.09566405164775021,
+              0.09093782879983837,
+              -0.010722191051824679
+            ],
+            [
+              -0.09518523177167912,
+              0.09133906337557071,
+              -0.010050010674925933
+            ],
+            [
+              -0.09454441799978228,
+              0.09172462612114625,
+              -0.009503847450801226
+            ],
+            [
+              -0.09377283038809131,
+              0.09207460397685416,
+              -0.009112944609370016
+            ],
+            [
+              -0.09290967622802318,
+              0.09237050487169537,
+              -0.00889881883838404
+            ],
+            [
+              -0.092,
+              0.09259661868757382,
+              -0.008873270646253744
+            ],
+            [
+              -0.0910916018182941,
+              0.09274122461197862,
+              -0.009037267561993773
+            ],
+            [
+              -0.09023160106272321,
+              0.09279735459280249,
+              -0.00938105934687574
+            ],
+            [
+              -0.08946337379574926,
+              0.09276298782434964,
+              -0.00988541489101085
+            ],
+            [
+              -0.08882433787816008,
+              0.09264077224101529,
+              -0.010523495124693322
+            ],
+            [
+              -0.08834462980604053,
+              0.09243749061374897,
+              -0.011262829742383695
+            ],
+            [
+              -0.08804642004323766,
+              0.09216346797820292,
+              -0.012067078352921378
+            ],
+            [
+              -0.08794355175191029,
+              0.09183202284259517,
+              -0.01289751089353438
+            ],
+            [
+              -0.08804127249437335,
+              0.09145897564381603,
+              -0.013714303089003538
+            ],
+            [
+              -0.08833594835224981,
+              0.09106217120016163,
+              -0.014477808948175325
+            ],
+            [
+              -0.0888147682283209,
+              0.09066093662442928,
+              -0.015149989325074071
+            ],
+            [
+              -0.08945558200021773,
+              0.09027537387885373,
+              -0.015696152549198778
+            ],
+            [
+              -0.09022716961190869,
+              0.08992539602314586,
+              -0.016087055390629983
+            ],
+            [
+              -0.09109032377197683,
+              0.08962949512830462,
+              -0.016301181161615958
+            ],
+            [
+              -0.092,
+              0.08940338131242617,
+              -0.016326729353746256
+            ],
+            [
+              -0.09290839818170593,
+              0.08925877538802138,
+              -0.016162732438006228
+            ],
+            [
+              -0.09376839893727679,
+              0.08920264540719752,
+              -0.015818940653124263
+            ],
+            [
+              -0.09453662620425075,
+              0.08923701217565036,
+              -0.015314585108989148
+            ],
+            [
+              -0.09517566212183994,
+              0.08935922775898472,
+              -0.014676504875306678
+            ],
+            [
+              -0.09565537019395948,
+              0.08956250938625103,
+              -0.013937170257616305
+            ],
+            [
+              -0.09595357995676233,
+              0.08983653202179707,
+              -0.013132921647078626
+            ],
+            [
+              -0.0960564482480897,
+              0.09016797715740485,
+              -0.01230248910646562
+            ]
+          ],
+          "mode": "enclosed-separate-tendon-sheath",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/flexor-hallucis-longus.10d",
+            "sha256": "50ee5e5a11b8f296e89e12a0d398c3343cb25eb7a9673b7f5d1288069b44e72b",
+            "bytes": 185792
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/flexor-hallucis-longus.sdfb",
+            "sha256": "343214194bd5895c2177b7d608f0380eb05c08f4c680b96bf403e2170d1a0f38",
+            "bytes": 161344
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/sections/offset-axial-right-flexor-hallucis-longus-sheath.json",
+            "sha256": "a01d1b85f0bee81b2ea42816093b734f3d53739c8e0df8c9681f5f8c3dad747b",
+            "bytes": 1463
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-flexor-hallucis-longus-registered-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-flexor-hallucis-longus-registered-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#tarsal-tunnel-retromalleolar-tendon-sheath-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-right-flexor-hallucis-longus-sheath.json",
+          "genuineLumenTriangles": 1123,
+          "unqualifiedLumenTriangles": 21,
+          "fieldRoute": {
+            "role": "enclosed-separate-tendon-sheath",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-right-b/export/flexor-hallucis-longus.sdfb",
+              "sha256": "343214194bd5895c2177b7d608f0380eb05c08f4c680b96bf403e2170d1a0f38",
+              "bytes": 161344
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              -0.09015139460097998,
+              0.09003199363360181,
+              -0.016084329050499946
+            ],
+            "anchorPhiM": 0.0006526655633933842,
+            "positiveVisitedNodes": 2442,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "50ee5e5a11b8f296e89e12a0d398c3343cb25eb7a9673b7f5d1288069b44e72b",
+            "fieldSha256": "343214194bd5895c2177b7d608f0380eb05c08f4c680b96bf403e2170d1a0f38",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.0875
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              76.69881015725004
+            ],
+            "rawTissueTriangles": 3390,
+            "rawLumenTriangles": 1144,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 1144,
+                "classifications": {
+                  "genuine": 1123,
+                  "outside-local": 21
+                },
+                "exactContourCentroids": 1123,
+                "exactCentroidAreaMm2": 35.60876649148087,
+                "nativeAreaMm2": 35.69406194,
+                "centreMm": [
+                  -91.08267,
+                  87.5,
+                  -11.16865
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.0875
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.055499999999999994
+          }
+        },
+        "offset-axial-left-tibialis-posterior-sheath": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.0825415086660124
+          ],
+          "key": "tibialis-posterior",
+          "anchors": [
+            [
+              0.09428613539813091,
+              0.08547975902247548,
+              0.009099409480806205
+            ],
+            [
+              0.09419045274596828,
+              0.08503868709277665,
+              0.008388716096369944
+            ],
+            [
+              0.09390673335741537,
+              0.08464521772107611,
+              0.00769453655901089
+            ],
+            [
+              0.0934466094714447,
+              0.08431825582078448,
+              0.007049631476911225
+            ],
+            [
+              0.09282965849263679,
+              0.08407457068150756,
+              0.006485879447353807
+            ],
+            [
+              0.0920838051771988,
+              0.08392791481183973,
+              0.0060330318601111415
+            ],
+            [
+              0.09124534853468386,
+              0.08388777001060452,
+              0.005716776372122015
+            ],
+            [
+              0.09035788518653037,
+              0.08395790038634093,
+              0.005556167286932227
+            ],
+            [
+              0.08946954557948675,
+              0.08413524306316847,
+              0.005561067876190854
+            ],
+            [
+              0.08862878783577319,
+              0.08440978211991593,
+              0.005730678211828269
+            ],
+            [
+              0.0878799914610263,
+              0.08476564038241022,
+              0.006053888488942488
+            ],
+            [
+              0.08726026465890574,
+              0.08518295118085775,
+              0.006511209081520303
+            ],
+            [
+              0.08679802481878135,
+              0.08563976022033148,
+              0.007077286500789946
+            ],
+            [
+              0.08651292173239478,
+              0.08611345581272992,
+              0.007723097606346151
+            ],
+            [
+              0.08641632381102046,
+              0.08658165954655167,
+              0.008417479418551872
+            ],
+            [
+              0.08651180181969706,
+              0.08702275880996044,
+              0.009128102659050544
+            ],
+            [
+              0.08679536840519797,
+              0.08741629274167645,
+              0.00982214229331842
+            ],
+            [
+              0.08725541884221827,
+              0.08774335646572073,
+              0.010466883216193143
+            ],
+            [
+              0.08787240602277553,
+              0.0879871683654936,
+              0.011030495017942548
+            ],
+            [
+              0.08861842329215881,
+              0.08813394709152289,
+              0.011483255636175544
+            ],
+            [
+              0.08945715511724728,
+              0.0881741722509535,
+              0.011799478315615747
+            ],
+            [
+              0.09034494173967134,
+              0.08810404970038997,
+              0.011960092298133183
+            ],
+            [
+              0.0912335603861239,
+              0.08792663941395532,
+              0.011955223576176167
+            ],
+            [
+              0.09207447404063913,
+              0.08765198392819556,
+              0.01178567860093446
+            ],
+            [
+              0.09282327376322087,
+              0.08729599948738632,
+              0.011462578003481612
+            ],
+            [
+              0.09344287393412973,
+              0.08687858316618596,
+              0.011005403877662585
+            ],
+            [
+              0.09390490669841248,
+              0.0864217021747736,
+              0.010439475653670184
+            ],
+            [
+              0.09418977136941895,
+              0.0859479686951697,
+              0.009793769095841117
+            ]
+          ],
+          "mode": "enclosed-separate-tendon-sheath",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/tibialis-posterior.10d",
+            "sha256": "af52f638ff58200add855c363f5529a5f34e6e282d772212739eb0ec9c3a052d",
+            "bytes": 174272
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/tibialis-posterior.sdfb",
+            "sha256": "864a6881d3d2361feb3dda8c964d341b45152e8f765d62f808a0389416456b10",
+            "bytes": 149824
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/sections/offset-axial-left-tibialis-posterior-sheath.json",
+            "sha256": "d20ff728b72f7433d897eb1bb88ce3eac907be3bf4d801271940018c46f68243",
+            "bytes": 1464
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-tibialis-posterior-registered-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-tibialis-posterior-registered-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#tarsal-tunnel-retromalleolar-tendon-sheath-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-left-tibialis-posterior-sheath.json",
+          "genuineLumenTriangles": 997,
+          "unqualifiedLumenTriangles": 11,
+          "fieldRoute": {
+            "role": "enclosed-separate-tendon-sheath",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/tibialis-posterior.sdfb",
+              "sha256": "864a6881d3d2361feb3dda8c964d341b45152e8f765d62f808a0389416456b10",
+              "bytes": 149824
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              0.08852359815500677,
+              0.08561448054388165,
+              0.005147958640009165
+            ],
+            "anchorPhiM": 0.0006479539442807436,
+            "positiveVisitedNodes": 2046,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "af52f638ff58200add855c363f5529a5f34e6e282d772212739eb0ec9c3a052d",
+            "fieldSha256": "864a6881d3d2361feb3dda8c964d341b45152e8f765d62f808a0389416456b10",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.0825415086660124
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              79.71252902334993
+            ],
+            "rawTissueTriangles": 3042,
+            "rawLumenTriangles": 1008,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 1008,
+                "classifications": {
+                  "genuine": 997,
+                  "outside-local": 11
+                },
+                "exactContourCentroids": 997,
+                "exactCentroidAreaMm2": 37.78277647520888,
+                "nativeAreaMm2": 37.85917955,
+                "centreMm": [
+                  89.32036,
+                  82.54151,
+                  11.22804
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.0825415086660124
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.0505415086660124
+          }
+        },
+        "offset-axial-left-flexor-digitorum-longus-sheath": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.0859701013607361
+          ],
+          "key": "flexor-digitorum-longus",
+          "anchors": [
+            [
+              0.08719255378904633,
+              0.08925244810536095,
+              -0.0056756748978626015
+            ],
+            [
+              0.08710249837843306,
+              0.08888423307017312,
+              -0.006317362350612782
+            ],
+            [
+              0.08684584693404651,
+              0.08854862115355626,
+              -0.006931088866890802
+            ],
+            [
+              0.08643361876886976,
+              0.08826100055375208,
+              -0.00748882396431531
+            ],
+            [
+              0.0858830664179438,
+              0.08803530447538298,
+              -0.007963978144360208
+            ],
+            [
+              0.08521803114345856,
+              0.0878835744513228,
+              -0.008332092218692258
+            ],
+            [
+              0.08446931057143409,
+              0.08781518567685588,
+              -0.008572100800086729
+            ],
+            [
+              0.0836744531150672,
+              0.08783569264128582,
+              -0.008668336668115227
+            ],
+            [
+              0.08287617405397674,
+              0.08794553653579056,
+              -0.008612996608256897
+            ],
+            [
+              0.08211896930523391,
+              0.08813920750740424,
+              -0.008408127807310747
+            ],
+            [
+              0.08144460610437645,
+              0.08840547580076867,
+              -0.008065976656707885
+            ],
+            [
+              0.08088811709486585,
+              0.08872876322188668,
+              -0.007607310349899872
+            ],
+            [
+              0.08047564366363255,
+              0.08909104814328977,
+              -0.0070585235991821975
+            ],
+            [
+              0.08022422309824057,
+              0.08947353866757866,
+              -0.006448819514424775
+            ],
+            [
+              0.08014265926450298,
+              0.089857739470282,
+              -0.005808245300616722
+            ],
+            [
+              0.08023256437878981,
+              0.09022598069104293,
+              -0.005166617515026294
+            ],
+            [
+              0.08048909168531326,
+              0.09056165352106624,
+              -0.004552999784369495
+            ],
+            [
+              0.08090124490006675,
+              0.09084936694163365,
+              -0.003995386621927043
+            ],
+            [
+              0.08145179865870106,
+              0.09107517561046535,
+              -0.0035203320378117318
+            ],
+            [
+              0.08211693077322904,
+              0.09122701429515401,
+              -0.0031522753458300386
+            ],
+            [
+              0.0828658373738503,
+              0.09129547699871123,
+              -0.0029122836748041083
+            ],
+            [
+              0.08366092780041895,
+              0.09127498363945172,
+              -0.002816038977126904
+            ],
+            [
+              0.08445941857352701,
+              0.09116508709517045,
+              -0.002871354126935214
+            ],
+            [
+              0.08521675129130643,
+              0.090971315922031,
+              -0.0030761761913039726
+            ],
+            [
+              0.08589113296745379,
+              0.0907049324830966,
+              -0.003418247662466077
+            ],
+            [
+              0.08644754668423299,
+              0.09038154376678559,
+              -0.0038768052177260196
+            ],
+            [
+              0.08685988729047095,
+              0.09001918646157747,
+              -0.00442548118364508
+            ],
+            [
+              0.08711115061601385,
+              0.08963665616185937,
+              -0.00503511060171358
+            ]
+          ],
+          "mode": "enclosed-separate-tendon-sheath",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/flexor-digitorum-longus.10d",
+            "sha256": "dc8b84dbb7fa1c2ca67a7470fabd2b855db05b9512a3df496a5c883343d4a719",
+            "bytes": 171968
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/flexor-digitorum-longus.sdfb",
+            "sha256": "f598b97a064c3da57f6a464fcaf634b27eaab87ad411322005689755534c5bdb",
+            "bytes": 147520
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/sections/offset-axial-left-flexor-digitorum-longus-sheath.json",
+            "sha256": "c474826bceb1a48be75e0caaa6c0cc4b3bacac542670749f4cfd097659471c6c",
+            "bytes": 1473
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-flexor-digitorum-longus-registered-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-flexor-digitorum-longus-registered-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#tarsal-tunnel-retromalleolar-tendon-sheath-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-left-flexor-digitorum-longus-sheath.json",
+          "genuineLumenTriangles": 958,
+          "unqualifiedLumenTriangles": 2,
+          "fieldRoute": {
+            "role": "enclosed-separate-tendon-sheath",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/flexor-digitorum-longus.sdfb",
+              "sha256": "f598b97a064c3da57f6a464fcaf634b27eaab87ad411322005689755534c5bdb",
+              "bytes": 147520
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              0.08071485243272036,
+              0.08986698416993022,
+              -0.007673331769183278
+            ],
+            "anchorPhiM": 0.0006523858173750341,
+            "positiveVisitedNodes": 1963,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "dc8b84dbb7fa1c2ca67a7470fabd2b855db05b9512a3df496a5c883343d4a719",
+            "fieldSha256": "f598b97a064c3da57f6a464fcaf634b27eaab87ad411322005689755534c5bdb",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.0859701013607361
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              65.61840891295007
+            ],
+            "rawTissueTriangles": 2764,
+            "rawLumenTriangles": 960,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 960,
+                "classifications": {
+                  "genuine": 958,
+                  "outside-local": 2
+                },
+                "exactContourCentroids": 958,
+                "exactCentroidAreaMm2": 34.177183549286205,
+                "nativeAreaMm2": 34.21498983,
+                "centreMm": [
+                  82.68601,
+                  85.9701,
+                  -3.07344
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.0859701013607361
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.0539701013607361
+          }
+        },
+        "offset-axial-left-flexor-hallucis-longus-sheath": {
+          "planeABCD": [
+            0.0,
+            1.0,
+            0.0,
+            -0.08743510642780403
+          ],
+          "key": "flexor-hallucis-longus",
+          "anchors": [
+            [
+              0.09887868825513829,
+              0.09009679235511478,
+              -0.012207784824120474
+            ],
+            [
+              0.0987758928463453,
+              0.08976183836759938,
+              -0.013030357141145348
+            ],
+            [
+              0.09847708177423309,
+              0.08948382573845157,
+              -0.013827451028179876
+            ],
+            [
+              0.09799555538110621,
+              0.08927613777717852,
+              -0.01456124724320735
+            ],
+            [
+              0.09735274752867132,
+              0.0891494095075333,
+              -0.015195856945102988
+            ],
+            [
+              0.09657819222407776,
+              0.0891109529178844,
+              -0.015698666148729473
+            ],
+            [
+              0.0957092185163101,
+              0.0891640367072,
+              -0.016042160489181532
+            ],
+            [
+              0.09478988911558611,
+              0.08930713550608023,
+              -0.016206224091067284
+            ],
+            [
+              0.09386871283659712,
+              0.08953343590175304,
+              -0.01618050321212896
+            ],
+            [
+              0.09299510752926102,
+              0.08983095746818993,
+              -0.01596602416751919
+            ],
+            [
+              0.09221532546277322,
+              0.09018345750173518,
+              -0.015575296946546644
+            ],
+            [
+              0.09156897107295395,
+              0.09057190893678929,
+              -0.015030783124957644
+            ],
+            [
+              0.09108690312116555,
+              0.09097608465282656,
+              -0.014362376289985936
+            ],
+            [
+              0.09079053567410991,
+              0.09137585268520076,
+              -0.013604796445467113
+            ],
+            [
+              0.09069200764843494,
+              0.09175205665756192,
+              -0.012795472554659919
+            ],
+            [
+              0.09079464327817861,
+              0.09208707350661188,
+              -0.011973012839190604
+            ],
+            [
+              0.09109335480387397,
+              0.09236520822605268,
+              -0.011176084030995629
+            ],
+            [
+              0.09157486419711545,
+              0.09257306116609715,
+              -0.010442454794422797
+            ],
+            [
+              0.09221775795329407,
+              0.09269996638845071,
+              -0.009807969371755198
+            ],
+            [
+              0.09299250567253353,
+              0.09273857066105046,
+              -0.009305220853206616
+            ],
+            [
+              0.09386174904426484,
+              0.09268556561778483,
+              -0.00896172974090323
+            ],
+            [
+              0.09478136014222918,
+              0.092542454382239,
+              -0.008797630974421176
+            ],
+            [
+              0.09570274963338446,
+              0.09231605606873952,
+              -0.008823289785124151
+            ],
+            [
+              0.09657644040431498,
+              0.09201838147097224,
+              -0.009037676464545685
+            ],
+            [
+              0.09735616868128394,
+              0.0916657129657204,
+              -0.009428276666858757
+            ],
+            [
+              0.0980023631025849,
+              0.09127711104096353,
+              -0.009972643534956274
+            ],
+            [
+              0.09848421681194669,
+              0.09087282415461262,
+              -0.010640921536108738
+            ],
+            [
+              0.09878036143096057,
+              0.09047299655668498,
+              -0.011398435598812331
+            ]
+          ],
+          "mode": "enclosed-separate-tendon-sheath",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/flexor-hallucis-longus.10d",
+            "sha256": "736a72451f0b0bef679af9b94d9d4d7b554e787e080135838f2fc7462fbeaaff",
+            "bytes": 188992
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/flexor-hallucis-longus.sdfb",
+            "sha256": "83f4b1d86765273a671acd323ead2c9779b46af88c672167792ed74297d8b336",
+            "bytes": 161344
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/sections/offset-axial-left-flexor-hallucis-longus-sheath.json",
+            "sha256": "944b9453f30efd2efc40cd1d534895886f7947702e003c2bb7f7e3f2dd36f9d6",
+            "bytes": 1474
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-flexor-hallucis-longus-registered-synovial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-flexor-hallucis-longus-registered-synovial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#tarsal-tunnel-retromalleolar-tendon-sheath-lumen"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-axial-left-flexor-hallucis-longus-sheath.json",
+          "genuineLumenTriangles": 1131,
+          "unqualifiedLumenTriangles": 25,
+          "fieldRoute": {
+            "role": "enclosed-separate-tendon-sheath",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-sheath-left-b/export/flexor-hallucis-longus.sdfb",
+              "sha256": "83f4b1d86765273a671acd323ead2c9779b46af88c672167792ed74297d8b336",
+              "bytes": 161344
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              0.09293607156723738,
+              0.08995032275561243,
+              -0.015969554195180535
+            ],
+            "anchorPhiM": 0.0006590051343664527,
+            "positiveVisitedNodes": 2437,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "736a72451f0b0bef679af9b94d9d4d7b554e787e080135838f2fc7462fbeaaff",
+            "fieldSha256": "83f4b1d86765273a671acd323ead2c9779b46af88c672167792ed74297d8b336",
+            "plane": [
+              0.0,
+              1.0,
+              0.0,
+              -0.08743510642780403
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              76.86352300194962
+            ],
+            "rawTissueTriangles": 3430,
+            "rawLumenTriangles": 1156,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 1156,
+                "classifications": {
+                  "genuine": 1131,
+                  "outside-local": 25
+                },
+                "exactContourCentroids": 1131,
+                "exactCentroidAreaMm2": 35.599810116533625,
+                "nativeAreaMm2": 35.66468207,
+                "centreMm": [
+                  93.86078,
+                  87.4351,
+                  -11.08075
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.032
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              1.0,
+              0.0,
+              -0.08743510642780403
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.055435106427804026
+          }
+        }
+      },
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/physical-targets-final.json",
+        "sha256": "ca68d09c09eb6b76c78f37add03bd7346cf1ee5b26d2aa224211c6ca0577ef5b",
+        "bytes": 72201
+      }
+    },
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#plantar-central-intermuscular-compartment-cleft": {
+      "mode": "tissue-occupied-dissection-interface",
+      "member": "outputs/sections/offset-foot-transverse-right-exposed-plantar-central-interface.json",
+      "sourceSha256": "416effc4998c3282b1d8b9743ec13263802e5819eff0f22d506e2a1f0e56a0fa",
+      "genuineLumenTriangles": 5311,
+      "qualifiedBilateralSections": {
+        "offset-foot-transverse-right-exposed-plantar-central-interface": {
+          "planeABCD": [
+            0.0,
+            0.0,
+            1.0,
+            -0.052
+          ],
+          "key": "exposed-plantar-central-interface",
+          "anchors": [
+            [
+              -0.112,
+              0.014,
+              0.052000000000000005
+            ]
+          ],
+          "mode": "tissue-occupied-dissection-interface",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-right-c/export/exposed-plantar-central-interface.10d",
+            "sha256": "416effc4998c3282b1d8b9743ec13263802e5819eff0f22d506e2a1f0e56a0fa",
+            "bytes": 280320
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-right-c/export/exposed-plantar-central-interface.sdfb",
+            "sha256": "64a54c4185fb88da3923d302927266c86e5f0fdd1a887e2da4843df9f899f74b",
+            "bytes": 248896
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-right-c/export/sections/offset-foot-transverse-right-exposed-plantar-central-interface.json",
+            "sha256": "a1e9eae4b94e88372d8878eb45ee28bbf964f7402b6d7a666178f0a2897254f0",
+            "bytes": 1441
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-registered-central-bed-fascial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#right-registered-central-bed-fascial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#plantar-central-intermuscular-compartment-cleft"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-foot-transverse-right-exposed-plantar-central-interface.json",
+          "genuineLumenTriangles": 5311,
+          "unqualifiedLumenTriangles": 3,
+          "fieldRoute": {
+            "role": "tissue-occupied-dissection-interface",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-right-c/export/exposed-plantar-central-interface.sdfb",
+              "sha256": "64a54c4185fb88da3923d302927266c86e5f0fdd1a887e2da4843df9f899f74b",
+              "bytes": 248896
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              -0.11158298188820481,
+              0.013870994094759226,
+              0.056763757951557636
+            ],
+            "anchorPhiM": 0.00593478512018919,
+            "positiveVisitedNodes": 15634,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "416effc4998c3282b1d8b9743ec13263802e5819eff0f22d506e2a1f0e56a0fa",
+            "fieldSha256": "64a54c4185fb88da3923d302927266c86e5f0fdd1a887e2da4843df9f899f74b",
+            "plane": [
+              0.0,
+              0.0,
+              1.0,
+              -0.052
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              262.1421066192995
+            ],
+            "rawTissueTriangles": 3698,
+            "rawLumenTriangles": 5314,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 5314,
+                "classifications": {
+                  "genuine": 5311,
+                  "outside-local": 3
+                },
+                "exactContourCentroids": 5311,
+                "exactCentroidAreaMm2": 259.0737494444391,
+                "nativeAreaMm2": 259.07387886,
+                "centreMm": [
+                  -111.99842,
+                  13.97004,
+                  52.0
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              0.0,
+              1.0,
+              0.009
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              0.0,
+              1.0,
+              -0.052
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.061
+          }
+        },
+        "offset-foot-transverse-left-exposed-plantar-central-interface": {
+          "planeABCD": [
+            0.0,
+            0.0,
+            1.0,
+            -0.052
+          ],
+          "key": "exposed-plantar-central-interface",
+          "anchors": [
+            [
+              0.115,
+              0.014039241205842264,
+              0.051942385407068456
+            ]
+          ],
+          "mode": "tissue-occupied-dissection-interface",
+          "sourceLeaf": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-left-c/export/exposed-plantar-central-interface.10d",
+            "sha256": "8063c16726cf1ad9458f7a9c6cfa969bb6eadfa98f9b33da83260effd113c20b",
+            "bytes": 280320
+          },
+          "sourceField": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-left-c/export/exposed-plantar-central-interface.sdfb",
+            "sha256": "e76cc23088a25ef90dd572009eed1da2add72f0514ee285edd3c01e3ced2af13",
+            "bytes": 248896
+          },
+          "nativeDescriptor": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-left-c/export/sections/offset-foot-transverse-left-exposed-plantar-central-interface.json",
+            "sha256": "c7c86055b55f5bf54868847024b6d75ba5705e2cc204d61debcda9b3246c37bc",
+            "bytes": 1439
+          },
+          "pickIris": {
+            "0": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-registered-central-bed-fascial-wall",
+            "1": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#left-registered-central-bed-fascial-wall",
+            "2": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2:r3#plantar-central-intermuscular-compartment-cleft"
+          },
+          "nativeDescriptorMember": "outputs/sections/offset-foot-transverse-left-exposed-plantar-central-interface.json",
+          "genuineLumenTriangles": 5328,
+          "unqualifiedLumenTriangles": 0,
+          "fieldRoute": {
+            "role": "tissue-occupied-dissection-interface",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-left-c/export/exposed-plantar-central-interface.sdfb",
+              "sha256": "e76cc23088a25ef90dd572009eed1da2add72f0514ee285edd3c01e3ced2af13",
+              "bytes": 248896
+            },
+            "effectiveShape": [
+              48,
+              48,
+              48
+            ],
+            "anchor": [
+              0.11458234762540087,
+              0.013866967987269163,
+              0.05670727347023785
+            ],
+            "anchorPhiM": 0.0059890602715313435,
+            "positiveVisitedNodes": 15719,
+            "boundaryReached": false,
+            "boundaryWitnessMetres": [],
+            "boundaryWitnessSignsM": []
+          },
+          "exactApertureReplay": {
+            "leafSha256": "8063c16726cf1ad9458f7a9c6cfa969bb6eadfa98f9b33da83260effd113c20b",
+            "fieldSha256": "e76cc23088a25ef90dd572009eed1da2add72f0514ee285edd3c01e3ced2af13",
+            "plane": [
+              0.0,
+              0.0,
+              1.0,
+              -0.052
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              263.44139023385054
+            ],
+            "rawTissueTriangles": 3718,
+            "rawLumenTriangles": 5328,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 5328,
+                "classifications": {
+                  "genuine": 5328
+                },
+                "exactContourCentroids": 5328,
+                "exactCentroidAreaMm2": 260.33774184738496,
+                "nativeAreaMm2": 260.33774185,
+                "centreMm": [
+                  115.0003,
+                  14.00965,
+                  52.0
+                ]
+              }
+            ]
+          },
+          "planeRegistration": {
+            "referenceNormalAndOffset": [
+              0.0,
+              0.0,
+              1.0,
+              0.009
+            ],
+            "selectedNormalAndOffset": [
+              0.0,
+              0.0,
+              1.0,
+              -0.052
+            ],
+            "normalAngleDegrees": 0.0,
+            "planeOffsetMetres": 0.061
+          }
+        }
+      },
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/plantar-registration-final.json",
+        "sha256": "09ea168bce44fd7af14dfb494d6bddbb9d3644f1eeaad2560d5255aa1b7df29e",
+        "bytes": 10589
+      },
+      "intactDissectionEvidence": {
+        "right": {
+          "dMin": 0.6512488372093024,
+          "dMax": 0.930293023255814,
+          "physicalThicknessMillimetres": 11.9989,
+          "dorsoplantarBoundsMetres": [
+            0.0079974,
+            0.0199963
+          ],
+          "intact": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-right-c/export/intact-plantar-filling.10d",
+            "sha256": "224cf6f51e2688b611ce98f67652caae4e51d3b2513b40eaeba7300751e21799",
+            "bytes": 262784
+          },
+          "dissection": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-right-c/export/exposed-plantar-central-interface.10d",
+            "sha256": "416effc4998c3282b1d8b9743ec13263802e5819eff0f22d506e2a1f0e56a0fa",
+            "bytes": 280320
+          },
+          "assemblyConstituent": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/mounted-n/export/constituents/right-flexor-digitorum-brevis.10d",
+            "sha256": "40562a5b682be6ed063d7a171e89beee558bbfa4b87eb23ebfbca07dac56c394",
+            "bytes": 12800
+          },
+          "exactRemovedSurfaceMaxVertexDeviationMetres": 2.1155350501415716e-06,
+          "actualDonorModelMaxVertexDeviationMetres": 0,
+          "noUnmatchedDonorVertex": true,
+          "intactSignedOccupiedAnchorMetres": [
+            -0.11163830105215311,
+            0.014106449205428362,
+            0.05069710221141577
+          ],
+          "intactSignedOccupiedPhiMetres": -0.005827859975397587,
+          "registeredPlaneABCD": [
+            0.0,
+            0.0,
+            1.0,
+            -0.052
+          ],
+          "nativeOccupantContourAreaMm2": 262.1418499159512,
+          "nativeExposedInterfaceContourAreaMm2": 262.1421066192995,
+          "qualifiedIntactTissueTriangles": 7466,
+          "qualifiedDissectionInterfaceTriangles": 5311,
+          "compartmentOccupancy": "tissue-occupied-dissection-interface",
+          "exactIntactReplay": {
+            "qualifiedTissueCentroids": 7466,
+            "physicalContours": [
+              {
+                "enclosedPositiveContour": false,
+                "areaM2": 0.00026214184991595117,
+                "axes": [
+                  0,
+                  1
+                ],
+                "boundsM": [
+                  [
+                    -0.12599996,
+                    0.0079974
+                  ],
+                  [
+                    -0.09800003,
+                    0.0199963
+                  ]
+                ],
+                "vertices": 66
+              }
+            ],
+            "leafSha256": "224cf6f51e2688b611ce98f67652caae4e51d3b2513b40eaeba7300751e21799",
+            "fieldSha256": "427e583ae8ab816a03b65235d0bf91dc51726adfb25dd15a1383fbb3f0a9ddb4",
+            "plane": [
+              0.0,
+              0.0,
+              1.0,
+              -0.052
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [],
+            "rawTissueTriangles": 7472,
+            "rawLumenTriangles": 0,
+            "connectedPositiveCapGroups": []
+          },
+          "exactDissectionReplay": {
+            "qualifiedTissueCentroids": 3533,
+            "physicalContours": [
+              {
+                "enclosedPositiveContour": false,
+                "areaM2": 0.00041960373875084945,
+                "axes": [
+                  0,
+                  1
+                ],
+                "boundsM": [
+                  [
+                    -0.12859996,
+                    0.00589625
+                  ],
+                  [
+                    -0.09540003,
+                    0.02209499
+                  ]
+                ],
+                "vertices": 66
+              },
+              {
+                "enclosedPositiveContour": true,
+                "areaM2": 0.00026214210661929953,
+                "axes": [
+                  0,
+                  1
+                ],
+                "boundsM": [
+                  [
+                    -0.1260001,
+                    0.00799718
+                  ],
+                  [
+                    -0.0979999,
+                    0.01999631
+                  ]
+                ],
+                "vertices": 66
+              }
+            ],
+            "leafSha256": "416effc4998c3282b1d8b9743ec13263802e5819eff0f22d506e2a1f0e56a0fa",
+            "fieldSha256": "64a54c4185fb88da3923d302927266c86e5f0fdd1a887e2da4843df9f899f74b",
+            "plane": [
+              0.0,
+              0.0,
+              1.0,
+              -0.052
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              262.1421066192995
+            ],
+            "rawTissueTriangles": 3698,
+            "rawLumenTriangles": 5314,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 5314,
+                "classifications": {
+                  "genuine": 5311,
+                  "outside-local": 3
+                },
+                "exactContourCentroids": 5311,
+                "exactCentroidAreaMm2": 259.0737494444391,
+                "nativeAreaMm2": 259.07387886,
+                "centreMm": [
+                  -111.99842,
+                  13.97004,
+                  52.0
+                ]
+              }
+            ]
+          }
+        },
+        "left": {
+          "dMin": 0.6498862790697676,
+          "dMax": 0.9298000000000001,
+          "physicalThicknessMillimetres": 12.036289999999997,
+          "dorsoplantarBoundsMetres": [
+            0.0080186,
+            0.02005489
+          ],
+          "intact": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-left-c/export/intact-plantar-filling.10d",
+            "sha256": "78ff4e05e4171411c21b2fa53366a57fd2c02fdb17ddaa80f2e48044da260e87",
+            "bytes": 262784
+          },
+          "dissection": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/local-plantar-left-c/export/exposed-plantar-central-interface.10d",
+            "sha256": "8063c16726cf1ad9458f7a9c6cfa969bb6eadfa98f9b33da83260effd113c20b",
+            "bytes": 280320
+          },
+          "assemblyConstituent": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/mounted-n/export/constituents/left-flexor-digitorum-brevis.10d",
+            "sha256": "c824625f2a1efab1375856e892a4edc906a0aa725fc11fe574c94ea0e6e8c9f8",
+            "bytes": 12800
+          },
+          "exactRemovedSurfaceMaxVertexDeviationMetres": 1.99780125535682e-06,
+          "actualDonorModelMaxVertexDeviationMetres": 0,
+          "noUnmatchedDonorVertex": true,
+          "intactSignedOccupiedAnchorMetres": [
+            0.11463776556774974,
+            0.014148482034215704,
+            0.05063883611001074
+          ],
+          "intactSignedOccupiedPhiMetres": -0.005840871948748827,
+          "registeredPlaneABCD": [
+            0.0,
+            0.0,
+            1.0,
+            -0.052
+          ],
+          "nativeOccupantContourAreaMm2": 263.43825120940005,
+          "nativeExposedInterfaceContourAreaMm2": 263.44139023385054,
+          "qualifiedIntactTissueTriangles": 7469,
+          "qualifiedDissectionInterfaceTriangles": 5328,
+          "compartmentOccupancy": "tissue-occupied-dissection-interface",
+          "exactIntactReplay": {
+            "qualifiedTissueCentroids": 7469,
+            "physicalContours": [
+              {
+                "enclosedPositiveContour": false,
+                "areaM2": 0.0002634382512094,
+                "axes": [
+                  0,
+                  1
+                ],
+                "boundsM": [
+                  [
+                    0.10097692,
+                    0.0080186
+                  ],
+                  [
+                    0.12902297,
+                    0.02005489
+                  ]
+                ],
+                "vertices": 66
+              }
+            ],
+            "leafSha256": "78ff4e05e4171411c21b2fa53366a57fd2c02fdb17ddaa80f2e48044da260e87",
+            "fieldSha256": "6e478d71ee01f0719e6321d354ff8054353969562d2838232884a720b34d17a9",
+            "plane": [
+              0.0,
+              0.0,
+              1.0,
+              -0.052
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [],
+            "rawTissueTriangles": 7470,
+            "rawLumenTriangles": 0,
+            "connectedPositiveCapGroups": []
+          },
+          "exactDissectionReplay": {
+            "qualifiedTissueCentroids": 3535,
+            "physicalContours": [
+              {
+                "enclosedPositiveContour": false,
+                "areaM2": 0.00042166356696945003,
+                "axes": [
+                  0,
+                  1
+                ],
+                "boundsM": [
+                  [
+                    0.0983723,
+                    0.00591195
+                  ],
+                  [
+                    0.13162757,
+                    0.02215975
+                  ]
+                ],
+                "vertices": 66
+              },
+              {
+                "enclosedPositiveContour": true,
+                "areaM2": 0.00026344139023385055,
+                "axes": [
+                  0,
+                  1
+                ],
+                "boundsM": [
+                  [
+                    0.10097683,
+                    0.00801845
+                  ],
+                  [
+                    0.12902306,
+                    0.02005489
+                  ]
+                ],
+                "vertices": 66
+              }
+            ],
+            "leafSha256": "8063c16726cf1ad9458f7a9c6cfa969bb6eadfa98f9b33da83260effd113c20b",
+            "fieldSha256": "e76cc23088a25ef90dd572009eed1da2add72f0514ee285edd3c01e3ced2af13",
+            "plane": [
+              0.0,
+              0.0,
+              1.0,
+              -0.052
+            ],
+            "grid": [
+              48,
+              48,
+              48
+            ],
+            "closedNativeContourAreasMm2": [
+              263.44139023385054
+            ],
+            "rawTissueTriangles": 3718,
+            "rawLumenTriangles": 5328,
+            "connectedPositiveCapGroups": [
+              {
+                "triangles": 5328,
+                "classifications": {
+                  "genuine": 5328
+                },
+                "exactContourCentroids": 5328,
+                "exactCentroidAreaMm2": 260.33774184738496,
+                "nativeAreaMm2": 260.33774185,
+                "centreMm": [
+                  115.0003,
+                  14.00965,
+                  52.0
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "planeReviews": {
+    "coronal-gluteal-thigh-crural-foot": {
+      "member": "outputs/sections/coronal-gluteal-thigh-crural-foot.json",
+      "exactPlaneABCD": [
+        0.0,
+        0.0,
+        1.0,
+        0.009
+      ],
+      "nativeTissueTriangles": 12718,
+      "unassignedRawCapTriangles": 6,
+      "scoreTarget": false,
+      "scope": "Exact morphology control; typed targets use registered independent sections."
+    },
+    "sagittal-patellar-achilles-plantar-aponeurosis": {
+      "member": "outputs/sections/sagittal-patellar-achilles-plantar-aponeurosis.json",
+      "exactPlaneABCD": [
+        1.0,
+        0.0,
+        0.0,
+        0.112
+      ],
+      "nativeTissueTriangles": 10462,
+      "unassignedRawCapTriangles": 26,
+      "scoreTarget": false,
+      "scope": "Exact morphology control; typed targets use registered independent sections."
+    },
+    "axial-midfoot-four-plantar-layers": {
+      "member": "outputs/sections/axial-midfoot-four-plantar-layers.json",
+      "exactPlaneABCD": [
+        0.0,
+        1.0,
+        0.0,
+        -0.032
+      ],
+      "nativeTissueTriangles": 8822,
+      "unassignedRawCapTriangles": 0,
+      "scoreTarget": false,
+      "scope": "Exact morphology control; typed targets use registered independent sections."
+    },
+    "foot-transverse-four-plantar-depths": {
+      "member": "outputs/sections/foot-transverse-four-plantar-depths.json",
+      "exactPlaneABCD": [
+        0.0,
+        0.0,
+        1.0,
+        -0.098
+      ],
+      "nativeTissueTriangles": 1356,
+      "unassignedRawCapTriangles": 0,
+      "scoreTarget": false,
+      "scope": "Exact morphology control; typed targets use registered independent sections."
+    }
+  },
+  "reopenMatch": true,
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/selection.json",
+      "sha256": "684798236046b78262c9166d97b01391367e52a8b85b90a6c7cc8056fc1e1685"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2.10d",
+      "sha256": "33e812cecb5aac0f50d997dab3b8b02d330195547f418401b6f635a45b87f559"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2.sdfb",
+      "sha256": "92323c588c0513db4fe3006fbf985419acfce8104c13e6b9a43f7fde1345ef7a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2.hmc",
+      "sha256": "2e8889aea6a3472f00d6f1bddb01b34cc36655cccebb0301c0decdbcf6ee2b53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/element.q42",
+      "sha256": "74d7e6a5c6287346cd3b82531814dcd4dadadbeefea571095823d2e415f1e2ed"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2.q42",
+      "sha256": "79ecb57df7c8b4f04fcc064d93b24f61cd8e32342481383e2a93fa445e3df3c2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/physical-targets-final.json",
+      "sha256": "ca68d09c09eb6b76c78f37add03bd7346cf1ee5b26d2aa224211c6ca0577ef5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/plantar-registration-final.json",
+      "sha256": "09ea168bce44fd7af14dfb494d6bddbb9d3644f1eeaad2560d5255aa1b7df29e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/primary-exact-topology.json",
+      "sha256": "8b0d6fd75ec3cb10ab44c62109902e8bddd7c08d1738fd371e06888009ed3a7a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/native-rig-field-readback-final.json",
+      "sha256": "0c6ab941fbb4dfef14f53484dfb3c7b8d30fcb0307fc0ff36e168fcd003a193e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/mechanical-attachments-n.json",
+      "sha256": "e37c57f4309de13e78fb6124196d4cd92dd9e0b8188158a6b12d3caaa3128e55"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/anatomical-layer-replay-n.json",
+      "sha256": "7be4650b5b3611ad07e1d4fea0f86a42e710c2e0fdde79db5787b8a89c61cb3e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/mounted-n-topology.json",
+      "sha256": "e33cbd84a2a6bfea6357721ec0a80bb1bd1573517170032589bc457904fbb2e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/native-semantic-replay.json",
+      "sha256": "47ae67a8013c0b475884a5f5c4191a74ae233a0b4808a9306ec19ec090454060"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/native-output-verification.json",
+      "sha256": "5536ecb974f745fec88b5e1fc00c74c550ee701583e96055e55182809452b14a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/native-model-validation.json",
+      "sha256": "66c40c437cf9610bf548fc722cbb4163895efe834ecb36cacf47a7742789838b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/active-display/native-replay.json",
+      "sha256": "ad428189e144ae529026081519b6bfa7afc81b8ba97f01d2da11acba6946b7c7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/strict-member-readback.json",
+      "sha256": "c21e3db722b47c37bcebfdef444cae9e3331f7ebde74948e2517d4d1dd43425c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/triceps-native-shared-seam-n.json",
+      "sha256": "64ffa0c66b64a43cac05f54073785590a046cc88891259bd976f1f7be01a57b9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/gait-n-native/pose-receipt.json",
+      "sha256": "e0feeff54b2ad86b00795d591b5967c2a72863dba00e2f07516ab247648393e4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "e3668199bb97a1740eaf187940909280ffbe9aad9f9537f129182bd7b909ee2c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "7fd5324b57958662338df5715d1e3cc2f89f5c0922dabbec2948416c4d912da8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "e336b93158540eef13485ae076645575dba87f9e270b4c04087d4b0d4e9dfe26"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/preview/review-receipt.json",
+      "sha256": "0ba1289d1f6d564036620653cc71a9651c5767f2554df4f44e5f500b1763c55f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/strict/female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2.hmc",
+      "sha256": "2e8889aea6a3472f00d6f1bddb01b34cc36655cccebb0301c0decdbcf6ee2b53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/active-display/preview/front-view-assumed.png",
+      "sha256": "1ced144025f084cf6fe3b7b5a5398a5e0ad907d2f4ebeacc63f63cd728763f25"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/active-display/preview/side-view-assumed.png",
+      "sha256": "e7a3d65942448a5ecc4210d098174bc9d87dc8e781c5ee2979e4cd4658408009"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/active-display/preview/three-quarter-view-assumed.png",
+      "sha256": "b1d4bbb8a8d8cf9b6871729bd6b523e3b0f91c40d7c27c52e4b9fb53c4a1f745"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/active-display/preview/review-receipt.json",
+      "sha256": "67c28b7fd5d7c051cad489d9e24675010ceaae4c0895b0e463c08154f2c0fc40"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-abductor-digiti-minimi.10d",
+      "sha256": "c60a3a5c9f06c9e12ba6b5199624d148242ab82a9a2eb8bd8796c68db9bc3e60"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-abductor-hallucis.10d",
+      "sha256": "e120a6be42a443c960bc8e3f8efe6ca643d16f5e856c7a092c606d0386e06167"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-achilles-tendon.10d",
+      "sha256": "17e68f3e2d1471b79f97a8a0c2dbf9b87677560aa91862a557b87b014ff1586d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-adductor-brevis.10d",
+      "sha256": "49df0c455b6f0c0b1d29e88f0401a2e1d7caa551f59ef539b0ceb89c3c1de68d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-adductor-hallucis-oblique.10d",
+      "sha256": "570db8ae44659885eaad80c7539383b2f422dd8644f1a978327983db39918b60"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-adductor-hallucis-transverse.10d",
+      "sha256": "e0df256fabbe4dcc4229df0599e70973c0e40d84e75e251663fc9da76b6c1777"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-adductor-longus.10d",
+      "sha256": "0a394ee8e96c1d54018cfbc727c65fbf4a29697c0bc263e60200956df7c7cd21"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-adductor-magnus.10d",
+      "sha256": "d8633bd98e9f1f9a27781d4346bf5b66f7321e13c7be6bda55f42b029c28102c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-articularis-genus.10d",
+      "sha256": "c849988d1ae02278b267fdca8cb906c7685f267b8b15dd91394420ef7429f043"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-biceps-femoris-long-head.10d",
+      "sha256": "530dd209aba9952204fe522051db9ef213335508c8a4f16be8107f4c1c820a58"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-biceps-femoris-short-head.10d",
+      "sha256": "cbd8e2c6e1107c1e3dd523bca79821a8778776b6310e7668e8b45ca11597b690"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-calcaneal-landmark.10d",
+      "sha256": "f845e28d63f3c640cebe21a484a6b57193c006ae70a6cc09b208dacd18183475"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-continuous-soleus-achilles.10d",
+      "sha256": "91efdaf33133628e657602c31646568d6b75ae8af6f1015e02edd43d001b090b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-dorsal-interosseous-1.10d",
+      "sha256": "473d4e76d9034fc4a66d1883c27dd5e5a9e465387d74576ba9f3879f53e2413e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-dorsal-interosseous-2.10d",
+      "sha256": "23ce17f84c8d251f1a9b9c39f21e0cda0eadf0d5c4b7f18fdedca6e064a2b178"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-dorsal-interosseous-3.10d",
+      "sha256": "278bd50fa70b7d2f1967e49780cd1d5d83d66efeebca937f5ce0147dc12cc59c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-dorsal-interosseous-4.10d",
+      "sha256": "b9b18be6820edb9c6b3b3b7a9456dcb819f219e70e7b5ab80fad359a24e36919"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-extensor-digitorum-brevis-slip-2.10d",
+      "sha256": "639517a5c7299f444accd0c63e93cdbef17b0d8c2ad0e745148b83d38f10c3fa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-extensor-digitorum-brevis-slip-3.10d",
+      "sha256": "70c4736d45f9cfc6bfef95dd293d3bdc996bbf3bee15e38cb120858ca9fb1cac"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-extensor-digitorum-brevis-slip-4.10d",
+      "sha256": "8591c475ef021685b910ba16d02f6b361ef1476ab54f0c2de53a3ee08cdbf839"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-extensor-digitorum-longus.10d",
+      "sha256": "76f0689e0a53195dce71ae78b1ce97bd15f6b6e99efc1dd9e1249f4664f17fd6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-extensor-hallucis-brevis.10d",
+      "sha256": "a3ea710329d0c001ef78509ab3f6bc39c67bd666689d83a26cb570f4fbf001e4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-extensor-hallucis-longus.10d",
+      "sha256": "602c300e5d02fe18e003c92c62327692f670851d57666da40b17c19904356abb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-femoral-axis.10d",
+      "sha256": "c250cef2ddcba3d3e891a75d74e831acf048a8fdf109564a6cc95c97368374ae"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-fibular-axis.10d",
+      "sha256": "84ae99077886537ea3a433a3ddbd22721900d314131bddae1f0b85b5925a2f07"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-fibularis-brevis.10d",
+      "sha256": "cfa2a02062732921089784bbf4020e848d645f5c6dfff5eb5fea824a97cc32ef"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-fibularis-longus.10d",
+      "sha256": "5362ccc1e85f3695ea21296838914e0e7b89d5d072494d92ae9e2fe27cc34007"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-fibularis-tertius.10d",
+      "sha256": "4cd9e1d76552510ac57226defe18964305c7c747159b81bb5496b67f8c9d8a1b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-flexor-digiti-minimi-brevis.10d",
+      "sha256": "61a67fc4afd09d349043883bc547ef70e1ffdb1a605885079a5f4f6d5e5a1ea1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-flexor-digitorum-brevis.10d",
+      "sha256": "c824625f2a1efab1375856e892a4edc906a0aa725fc11fe574c94ea0e6e8c9f8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-flexor-digitorum-longus.10d",
+      "sha256": "804fd417a06d5ed853857e7efd7809edcdff8d40d1833f6848b733a165064d32"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-flexor-hallucis-brevis-lateral.10d",
+      "sha256": "47aa3527b7c6699cb24fb2419d7c21573c1e1fba5204854c2e7ab822ac78368f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-flexor-hallucis-brevis-medial.10d",
+      "sha256": "7268f9a35dff11ef7a9263137bc5cba68006fe5db584a1598e9ed026f14ebfe2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-flexor-hallucis-longus.10d",
+      "sha256": "91e17519d4a4f97e25e9b4cabfa2bca77354d6bc229b6928e1bedead02383559"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-gluteus-maximus.10d",
+      "sha256": "3645efaa3d4bdbc4231afc1785d2dbc72ce4f8bf0562a21977795296b8d34d24"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-gluteus-medius.10d",
+      "sha256": "ca3ecb5be8a798750e5a13b5924b5d5f0ed7117ebbe17ca2c0d9c8d068035708"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-gluteus-minimus.10d",
+      "sha256": "e5ff6ca3901632bd98de030bedceb29940e63ee5af020a357bfa71b881907f78"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-gracilis.10d",
+      "sha256": "72d79c9b2895ef9fe5124410e2f5a5c1f5630c56406a2e006df39f3aabc2a6c1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-iliac-wing.10d",
+      "sha256": "803d24fb94f7106826043303818c53563f8faebe1c79cd334f33670d888663fa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-iliacus.10d",
+      "sha256": "b3b1b18a487864f5c3c334f5e4fc76c23f87de792e699cbf75c5623334f4a05c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-iliotibial-tract.10d",
+      "sha256": "a3f0a9f978969fbc2c4bf74d59ef8fedefc4cd716f6c68bc7fe62e0e7ce05d6c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-inferior-gemellus.10d",
+      "sha256": "5ad362467980e1b6c6f47b1c09952ed82fd3e0f95650da500fa6f839dbba6f6b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-intermediate-plantar-septum.10d",
+      "sha256": "e1685dc3d6c8789b03341116597be96ac78b215c6d2f9e3ebfdbd15d456ebcb1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-lateral-gastrocnemius.10d",
+      "sha256": "1b45f37e9ba315561c810ea30b72047261c711bc6390283ed691a46a9e8833f3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-lumbrical-1.10d",
+      "sha256": "93898d858514f8a46a5be0a057723433268550eef94b6d0ab07c5b2a7642ad5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-lumbrical-2.10d",
+      "sha256": "48974b41d00aea723e75b7416aa1fc7eea4f2fbd43b628e01b970bfa63e149bf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-lumbrical-3.10d",
+      "sha256": "683bf665e32b2bc3a68cb6b8f2c8826b6d58c941f3f4b99d880a4f386a8a8068"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-lumbrical-4.10d",
+      "sha256": "7cc708b719caf77d2c62d7d689767b14f0d187d7c6ebde3a6aa66d5c25c36f7c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-medial-gastrocnemius.10d",
+      "sha256": "adbd4f7eda5cbe89d6708fa85f424548f639fc73db0bf3a914a87d202844548f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-medial-plantar-septum.10d",
+      "sha256": "af3dbe839f6d6f6319b6a71f1a93e8df259b7a55d650db8a6010874c779bee41"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-navicular-landmark.10d",
+      "sha256": "e0bf43d2f71914439af105f0390448ba27a00cb1b12ad2fc25c2de59ef754fb1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-obturator-externus.10d",
+      "sha256": "5aea1813e770d09218943ca8f2e0615fb6ef9c77773ffac1ddc86c3fc45b9285"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-obturator-internus.10d",
+      "sha256": "64f9e0846db4b006f26e30ee9c6b1c954160cc125e60ae1b6d69dc59358a186f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-patella.10d",
+      "sha256": "290e31f6b1d319625a2550869b0d0df5ad324930758a05600160f9a04daaae10"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-patellar-ligament.10d",
+      "sha256": "6cc58e15b86a4f146a8a1541d311878b4733659dc1564a87ec22487c14c1991f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-pectineus.10d",
+      "sha256": "4addff7d3bc3c35af9f364d78d48cf3f5a7210884b8605cffc00c62dd78a98ee"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-piriformis.10d",
+      "sha256": "d69f566cc6cce8ab53b7347fd6a9642237013ac015226a4b8b4e45c59e10dc13"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-plantar-aponeurosis-central.10d",
+      "sha256": "46364aa36cfec51de27c9ae081a38d804f249e00af70bff3f39e497a20c1d406"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-plantar-aponeurosis-lateral.10d",
+      "sha256": "91ea0ed827588be79afc028418c0d35241626d06e2a4ea2b7c94b8da221c5daf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-plantar-aponeurosis-medial.10d",
+      "sha256": "e3c6dd909c62dc28f8fef551f9cd071b3eea8739380d82456f0b5a1f6a6e17cd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-plantar-interosseous-1.10d",
+      "sha256": "f5307779167f5287ccfb42bbb19e80ba5593152608dad25d3c10746e94d79f89"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-plantar-interosseous-2.10d",
+      "sha256": "5928df0e9a2969fe5e1e32d249a90ca197d309ff8d72260e4198bdea91c2f0b4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-plantar-interosseous-3.10d",
+      "sha256": "94b7572685d879e4d4ab0623d547fe9b5090ba453fb11489d96597d2efdc69c7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-plantaris.10d",
+      "sha256": "39581cf3395353b2c650fa0e6bd5b8728d13c95552d878cb4c0e0ec62d3e6c4e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-popliteus.10d",
+      "sha256": "180b4a3fa394b42109506903599935e3d926173171694a52c8f35ad70b4f8b34"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-psoas-major.10d",
+      "sha256": "8b511294ea4cdb249188352ae5b5bd4210b1874e7cfd4499c212d4c5a77d3e75"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-quadratus-femoris.10d",
+      "sha256": "bcc0d3d581e2d98e7242a13895041769daad7aae084c7e336d556e437db25528"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-quadratus-plantae-lateral.10d",
+      "sha256": "110a7d4eb5112d9a801542f6601e8b061bd14d2bac1eb8e0b64221d567f0fe4e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-quadratus-plantae-medial.10d",
+      "sha256": "2c424b4224a483cddb12798f7974217a6cba69cc9e92ab6b805abd368cf73b1f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-rectus-femoris.10d",
+      "sha256": "80da7a8759c0076848aceab4b2cade807ba80c1cfe0d470fd6137f7545488837"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-sartorius.10d",
+      "sha256": "b732d8244f61f43ebec68babec070b07bc758c05e0218f63a6d18848afa1e3b1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-semimembranosus.10d",
+      "sha256": "88546db66314924e435d7477f8af37889ef5bd5ece2f13d2beaedcbd644b5779"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-semitendinosus.10d",
+      "sha256": "2b13f90c52a07f32f0137e831471ef00cd3cdc81a175e488b940f7d66d9491d1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-soleus.10d",
+      "sha256": "08b072259eac4ce3a74a478ed8d62e422fcf1a852f69fdb2df096d772ecd80bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-superior-gemellus.10d",
+      "sha256": "6af825c8ad4d5c9fca7ad6f5b4a755024453fd8a9e993370f15c1647d38e61e9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-tensor-fasciae-latae.10d",
+      "sha256": "6eb0601e91e4bcb7a3564f232622eded2340dfb6b84b793e1b62a106d8cf001b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-tibial-axis.10d",
+      "sha256": "e01b33937488222e005db3d845d28074047c90e091326c96c8a54ebeff7cc38f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-tibialis-anterior.10d",
+      "sha256": "5b860a54f047e9d1ac486e129e07320a43c984440be863424b6076c7bdad3672"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-tibialis-posterior.10d",
+      "sha256": "3c41e88ac3b451cfd932cc5f3f0736acd9f31c7a06051678f1a3d0bef012744a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-vastus-intermedius.10d",
+      "sha256": "173e8fe4cf82b3717fddcdf8c897e406c3c4a32d6bbe111094d18de3a86fc904"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-vastus-lateralis.10d",
+      "sha256": "d2ab18519bec067a55bbcb8d84c149107d4b48051bb717dd2fc5f59ebbf4e5b0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/left-vastus-medialis.10d",
+      "sha256": "5b4a0630dbb35ace711e470648a9455dcee553af9f9849d09ec9d5cb6b618023"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-abductor-digiti-minimi.10d",
+      "sha256": "1c2831ad6280868080b88b0ce37216dc83a87cc6b998691a4312d3fff5efd08a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-abductor-hallucis.10d",
+      "sha256": "e7a1fdc911d04ef9eb90748d53ff66b9cc8027406572f70584e50d322e8e3839"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-achilles-tendon.10d",
+      "sha256": "f379d1a32f988d6b12ca3b58afeb1c57fcc17869141f3d830f3056db42c35863"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-adductor-brevis.10d",
+      "sha256": "078ecb0676c9e71209c38082cb6962f1b5feb47f168e8148024fe9298395343d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-adductor-hallucis-oblique.10d",
+      "sha256": "87b575ab998b897d32f74f5e1e1fc3ad84f8f776425468e1ec68530fd369de19"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-adductor-hallucis-transverse.10d",
+      "sha256": "dc8e498d0d96f89509c41f6ba1c97059b4dbf028d198c8f4365aa8bd99c9da15"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-adductor-longus.10d",
+      "sha256": "4ea6be53818a5c5b08ae1acbba66781978b17f9844480e0556488a7e8b043411"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-adductor-magnus.10d",
+      "sha256": "2ff129ffc029336a618142776aeeb00b3c91928182f975ffa40d3a06d76834da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-articularis-genus.10d",
+      "sha256": "a6757dc46fdece33eaf6bf44e9dfba1c02553962d61dd36916ed5c7d8a0fa0bb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-biceps-femoris-long-head.10d",
+      "sha256": "b63769c9806ec674f185edd6481b131f8d869a2e2d5124b7d5910f30fea90479"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-biceps-femoris-short-head.10d",
+      "sha256": "f3c0d3b52b285602587df40562f80735930e37e570c708a789a1a59b0f2484f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-calcaneal-landmark.10d",
+      "sha256": "9f973f4bd531341e6d0eb8a57b4774d11b1c0411ef658b7a83288d211ad9c21e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-continuous-soleus-achilles.10d",
+      "sha256": "d286dfa73120cf64a67220b9112c5dc5aa82fb4b7e420ee4b8f77c3cf70398e7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-dorsal-interosseous-1.10d",
+      "sha256": "5eca776bb2301d5733235171594953fed970bad8f92cc1d9ac00ec75cb188f24"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-dorsal-interosseous-2.10d",
+      "sha256": "15228b5e7bf99d363ea9e5478fa63465c5050d1b027a54d6e9fa6e9c49b95cc2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-dorsal-interosseous-3.10d",
+      "sha256": "796b39a483247328fafd10b6ff77da974fb9ad7dd61a7f612832b1118e653dd3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-dorsal-interosseous-4.10d",
+      "sha256": "822bc4b9a140ef81c8f04905b1371054a83909c0bef0ae55412ac9a3b569493d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-extensor-digitorum-brevis-slip-2.10d",
+      "sha256": "a9d22d171bc9f21785de624eb90fcfb3f9ff7c8cc15c521841d70aa231414fd5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-extensor-digitorum-brevis-slip-3.10d",
+      "sha256": "0898adfcb5afcaf6c6d00217c5d6e28fce4f96cc2c47b36c5d6b7cdef17603ae"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-extensor-digitorum-brevis-slip-4.10d",
+      "sha256": "5097ed197fb5a0194732279504362e215eb48cf0ea0d180a80457fa63c4ec499"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-extensor-digitorum-longus.10d",
+      "sha256": "a6163cbf05c7ad91d6906ae66a513a785f2afd52dd4e8405ce4201da6411ded6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-extensor-hallucis-brevis.10d",
+      "sha256": "7fee23c50b19db9cf6ce5f2c87026a5f901bbb1a925f2cd11152544d0ca61cb8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-extensor-hallucis-longus.10d",
+      "sha256": "6fb31a040eafe4ed152516662d69902c4f8039b0c1ad9155120a3447a033fc0a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-femoral-axis.10d",
+      "sha256": "88c62964cc9192f4848d38ed8050599159b25ba78b4bc80290b8c1abbaf9b5e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-fibular-axis.10d",
+      "sha256": "84ceaea497d67d3f858cb762929f63d040986894bcbdd12c5171020a5baba1e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-fibularis-brevis.10d",
+      "sha256": "af4c028695853bbd3d58abbd38fdb838f4a70ffa40f0abd908a30d5ddb8ee189"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-fibularis-longus.10d",
+      "sha256": "a796d0e66b79e478bc5408eb1cb8e017ea79d8655690d8bde448cc4b6cce521c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-fibularis-tertius.10d",
+      "sha256": "4d6fba8c378f65d58fff5d44bf06d0a6064afa1bb0c34fee4eaef27ce7c4ae3f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-flexor-digiti-minimi-brevis.10d",
+      "sha256": "75550b244b80dcf5a2145bc48b37935755d28c93ab7a4459613c16c3643f79a8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-flexor-digitorum-brevis.10d",
+      "sha256": "40562a5b682be6ed063d7a171e89beee558bbfa4b87eb23ebfbca07dac56c394"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-flexor-digitorum-longus.10d",
+      "sha256": "50c9950b8795c84fb3dfd16c1a07459107f166b7f05a39ef7a1daf2c2cec18c7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-flexor-hallucis-brevis-lateral.10d",
+      "sha256": "0cbdb0528553a543c3f74939aa536727d3cf0240d1e434769376bf8c63957c67"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-flexor-hallucis-brevis-medial.10d",
+      "sha256": "e78597607a2fa6f1fa27c38837ed8eb035443a34c40e06cf9e29491241c30d8b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-flexor-hallucis-longus.10d",
+      "sha256": "fd49be66a4fd1642a3a7e2f7c2574de51ff9a5271eeb0a1f8b0844fa68e2e549"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-gluteus-maximus.10d",
+      "sha256": "569d56311642c82880d2325027c24fd39da45e09a1625a09a80e9d0d62cc28da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-gluteus-medius.10d",
+      "sha256": "3393a77d524c525929eb75952d5c17129e51d0b98fb3b821d97765c8592446e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-gluteus-minimus.10d",
+      "sha256": "1e3f47328af3648cb4633debf956497294d7e28edd27f62f2e1a03a5c108e081"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-gracilis.10d",
+      "sha256": "2699aabcd7bed75d9fc4c91271c48dd1fb840c85d849e118dba1dc5d73d4c948"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-iliac-wing.10d",
+      "sha256": "ba36515f06f8881120c0267644b5786b26f7ea25aa6ddeb2ddf3a467c27fb807"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-iliacus.10d",
+      "sha256": "51e1cd2e42d2ccfa5c3f9af69c13820bd5d45764125b24a0b3077d7eea08a880"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-iliotibial-tract.10d",
+      "sha256": "3bf3399ed0513fba01275183d360af41b7caff231975f7224a2902662c691ff8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-inferior-gemellus.10d",
+      "sha256": "afbdf54d449fd6964c75a5ed84ddd0becbd99fe71fda6e13df6579e19033d8b8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-intermediate-plantar-septum.10d",
+      "sha256": "bf5e490ae26e7653fe72c2a8a117c13e609ba20e19ef8490418abc2759d89bb7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-lateral-gastrocnemius.10d",
+      "sha256": "c1d5bd1091f7b5b98fb503cf5b59615bdbc07cf6c071432c0c645d87143aec4d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-lumbrical-1.10d",
+      "sha256": "d21df46484744e53f320b7a3bce3c51c65f410aeb35772823702483b1ecf9c06"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-lumbrical-2.10d",
+      "sha256": "87a0c1d22124170b4f4a283ef3635cb061023e55191ae79fee26533dca1f8671"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-lumbrical-3.10d",
+      "sha256": "75198490798fa3551dba1eb0b69978044e4553e95aaed2cf3cd4f6bfa8e6cb14"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-lumbrical-4.10d",
+      "sha256": "a3fac6736b91ecfbcb2303d87f0e535bd844386df33cd90a58cee3ede2f23bbf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-medial-gastrocnemius.10d",
+      "sha256": "34c19891184b746300492a15e708c5352afca1850a79e09a4effc3d8cbf8d88d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-medial-plantar-septum.10d",
+      "sha256": "7314a57786bf0adbecb9f9f940140fbfb32f2173e348b770bf6a5bcbd94dfb9e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-navicular-landmark.10d",
+      "sha256": "fbcba4645f1fbaa044a70e05f20af98933b46aca742c8db30563489dac07172d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-obturator-externus.10d",
+      "sha256": "cf330abdee123dfc0191add30ad3fd66f33d40d8b5850b43eda76f6f5a215e45"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-obturator-internus.10d",
+      "sha256": "e74e002374fcea39a242f8682da08baebf5985b4e7f66a7acc29679b0787265a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-patella.10d",
+      "sha256": "783482765877cdedd5dbd4d6f8287ee94ff4303156bb10b105cbdfc20dd29013"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-patellar-ligament.10d",
+      "sha256": "98c3a33a060ed620941e5ad19b9034b7da91667fbbb01775e6147ace542ccf69"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-pectineus.10d",
+      "sha256": "503d0c8e7b46f29aa73d0bb9521cf1312f39e6b32fc195a22db75387f8ace8cd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-piriformis.10d",
+      "sha256": "905475b53703ac96a4cf9663bb2da6f1afb4b9e1e96b8c473c810f210dbf1e23"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-plantar-aponeurosis-central.10d",
+      "sha256": "8c1b0b6751dc1cade1e930fe8af4cea582ba50c0fb98bcbe34e2cc56f06d7fdc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-plantar-aponeurosis-lateral.10d",
+      "sha256": "0977e50774e4daab2b92f1c9bcc343f1379bd09df55dbb8158f690c5d01b9b69"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-plantar-aponeurosis-medial.10d",
+      "sha256": "3019dae9de6bef6f2f3e585baf5198f50cb21a0e961d28137a74efd2123e0b42"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-plantar-interosseous-1.10d",
+      "sha256": "966a5148c65a91bf28a193069a0b542e69b9884c00cf442cf6df58ffb39d1bb9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-plantar-interosseous-2.10d",
+      "sha256": "f2efe312e6bdcf14e1b06051ddb74c5e934c6201250d8bf6f84deaf847f0b3eb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-plantar-interosseous-3.10d",
+      "sha256": "68b350db9fe14a75e73f3b1efacca0c56762d716b757591dda355d110317e2d1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-plantaris.10d",
+      "sha256": "7f0f12521b679cf6bf14697691394e81f5970620a91ede9e51eca5013083591f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-popliteus.10d",
+      "sha256": "ec662e32d1e4246d95e9ba4527b2cebf48db40fe626248e61b255c144edcc4f0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-psoas-major.10d",
+      "sha256": "b9dec0c203c55478d3930bd65fa3f6aecfae8e43bc8970330b7474bb6cd8380c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-quadratus-femoris.10d",
+      "sha256": "08be6558248e6977f6fb0d706ace7cf815568c954aaaccb05f7b237af7d63a3a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-quadratus-plantae-lateral.10d",
+      "sha256": "8aa72af2ca444a289e95697415995824fd678b7c1400f4493e30fbf56b080ec0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-quadratus-plantae-medial.10d",
+      "sha256": "4cc94c1a5ef3eaad414579e9e39b1dd5d3be8ebc01d0feb0161896f7c58a8be9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-rectus-femoris.10d",
+      "sha256": "cc3627fe91ff99cd2ab845dd20699bfa605c45c19ac0f8913eea84a5554fcf7c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-sartorius.10d",
+      "sha256": "52e9388819f9f58159c4b9ba8c585e21606c16dd4bb200f7560809e14ed93c8b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-semimembranosus.10d",
+      "sha256": "ba068d361599938a82fb7c46e1812188e20fb7ee2fe1e438e03f9834ec4d5a25"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-semitendinosus.10d",
+      "sha256": "a0a96ca9e57eeed98ab6472054dac78d8e05e7e9f40735177e01831ac5a77274"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-soleus.10d",
+      "sha256": "afd4bb3827e53abe8efe3a996b4e83f45e8f04a105774909c4469a6b5f43d0a8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-superior-gemellus.10d",
+      "sha256": "025bfe5a2ccb62ce70ae138f0bf26ed16ac8e6b331a557143341f80bc49eca05"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-tensor-fasciae-latae.10d",
+      "sha256": "60e0c5d6896b9762bc924e1204d49b61d47b37709893df6d0946fac3ef14fbed"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-tibial-axis.10d",
+      "sha256": "170e46b9018d0c1c3f196eb249a8f52b330f597e55ae83665e2e565e2052827e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-tibialis-anterior.10d",
+      "sha256": "6352660c870a0d6851ba7ce06df1aa6e901e89a35f36e81bc2c8cedb6159b503"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-tibialis-posterior.10d",
+      "sha256": "da34637cf25dc1ef6baf7fbfb5c8872625080ae1b7bb40df6e3359f2ed27022b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-vastus-intermedius.10d",
+      "sha256": "db690700a8dc5805894e90acec0f5c13e942c9ddc81f1e4a76268ca055bcf994"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-vastus-lateralis.10d",
+      "sha256": "646979a794edb2b4a3d217d2ce677128a7c10a803c73e88573852f4eb6633d2f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/constituents/right-vastus-medialis.10d",
+      "sha256": "9f55593ef0e09fab310012b8fbe01929bdcdd7d7ca677be3e23de4b8bca3be48"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/combined-muscular-display.10d",
+      "sha256": "65110ba9a31bc3429157ed37d7ff22454affb27bd696241cc6e37f4d863000da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/bilateral-foot-display.10d",
+      "sha256": "ecba60c18bd7f5be820b9b3838b27300dd9ba60751f9d4d0e782dda35032cccf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/plantar-1-view.10d",
+      "sha256": "0c41154df11918b61c37339440701c344e397f574e2273e8d2666fab7dc9b703"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/plantar-2-view.10d",
+      "sha256": "86fc74df02e96ead280106e171f97e956b97d607a3948c5f24cbf6f793a664b4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/plantar-3-view.10d",
+      "sha256": "87a3231ae7ac81ae43d586164af3cc79affdfbc8f420ac2c5785de1f644f2e64"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/plantar-4-view.10d",
+      "sha256": "f8a2050eadc103e7da1be26fa96868183d01a3606ecf2d77e5bafc56143274f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/dorsal-view.10d",
+      "sha256": "635323c7c52c4131dcbd7efb696071fd52d1807f627b7d95ce414fd2d614ce5e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/osseous-reference-landmarks.10d",
+      "sha256": "c01d2edc6398556d3fe82eeb2c3721a34bf41406ed3ce783e7be3d2fa7e22f5f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/left-flexor-retinaculum.10d",
+      "sha256": "b1c9c6d40657004a9d9fcc9ffeb073f97d76f01365488372dfb590ff4f96eb1c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/left-retromalleolar-relationships.10d",
+      "sha256": "d2c29797539a8e971a0e58339dbd514d9444de814b5a2cac6b1be60603927ce3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/left-superior-extensor-retinaculum.10d",
+      "sha256": "ee45dd775f0473eb9f51440e315eb9544fc748e61c4bf11801613882e8f92a9a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/right-flexor-retinaculum.10d",
+      "sha256": "bb851fe41c122c4813a00dbecfaef1af0c188987a49cdb5f13214d50b73e0bda"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/right-retromalleolar-relationships.10d",
+      "sha256": "81ee7fcad479ae347f7a5db50bd3a4711f31482f5829c2a377c4b69ca5e8f59d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/right-superior-extensor-retinaculum.10d",
+      "sha256": "f7f8ab9b460939cf2fdcf26068aaf80333b02cb4c0ceb91609f0606ca2660d96"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/element.n3",
+      "sha256": "be3e82316fa74c3d2997bb76c990f39e31098b37ad0f18ae9e6e5a7ecaf50483"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/element.q42",
+      "sha256": "74d7e6a5c6287346cd3b82531814dcd4dadadbeefea571095823d2e415f1e2ed"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/female-bilateral-gluteal-iliopsoas-thigh-crural-compartments-and-four-layer-intrinsic-plantar-dorsal-foot-muscles-aponeurosis-skl2.q42",
+      "sha256": "79ecb57df7c8b4f04fcc064d93b24f61cd8e32342481383e2a93fa445e3df3c2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "92a5a2ffe0073e7cfddc92a63f03b5da30a2a18677c4f26678fce90c5d865602"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/element.shacl.ttl",
+      "sha256": "ad2f3191ecd5f6253103bdabde8feaab29cb6bcaa915755c6c87b9e34d938af3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/element.shex",
+      "sha256": "227ff7b27de57d2367733d4983a0c056b5bce232aa484aba141d7339ebb82b62"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/element.rules.n3",
+      "sha256": "c827244ca6cec9e53c931762079d069d370be99e9b8f5e03ebc47321feff518e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authorship.n3",
+      "sha256": "0957d8f374e77e9f236968a98e3c9f505cfc174c345d8ec45b5575d0855609a9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/native-semantic-replay.json",
+      "sha256": "47ae67a8013c0b475884a5f5c4191a74ae233a0b4808a9306ec19ec090454060"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/physical-targets-final.json",
+      "sha256": "ca68d09c09eb6b76c78f37add03bd7346cf1ee5b26d2aa224211c6ca0577ef5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/plantar-registration-final.json",
+      "sha256": "09ea168bce44fd7af14dfb494d6bddbb9d3644f1eeaad2560d5255aa1b7df29e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/primary-exact-topology.json",
+      "sha256": "8b0d6fd75ec3cb10ab44c62109902e8bddd7c08d1738fd371e06888009ed3a7a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/native-rig-field-readback-final.json",
+      "sha256": "0c6ab941fbb4dfef14f53484dfb3c7b8d30fcb0307fc0ff36e168fcd003a193e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/mechanical-attachments-n.json",
+      "sha256": "e37c57f4309de13e78fb6124196d4cd92dd9e0b8188158a6b12d3caaa3128e55"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/anatomical-layer-replay-n.json",
+      "sha256": "7be4650b5b3611ad07e1d4fea0f86a42e710c2e0fdde79db5787b8a89c61cb3e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/mounted-n-topology.json",
+      "sha256": "e33cbd84a2a6bfea6357721ec0a80bb1bd1573517170032589bc457904fbb2e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/pose-receipt.json",
+      "sha256": "e0feeff54b2ad86b00795d591b5967c2a72863dba00e2f07516ab247648393e4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/left-retromalleolar-relationships.png",
+      "sha256": "b6933ae894385e8d88a777b30437972209f884e9ba0dd0ff68ed126807e50d35"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/right-retromalleolar-relationships.png",
+      "sha256": "3f0f5acf76b2f2022751e6a10634d4b9cc4f3136c8fe894fd8346e3db4fac5ff"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/triceps-native-shared-seam.json",
+      "sha256": "64ffa0c66b64a43cac05f54073785590a046cc88891259bd976f1f7be01a57b9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/gait/gait-swing.10d",
+      "sha256": "6ca3ec383a8c7599b11c9773d1544907cdef36e71dc250c7fc57a64597e6f180"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/gait/gait-swing.png",
+      "sha256": "868df38708951a02c3cce26a29b6c44d71dbec3b5802149b2d67fcc132aba7c0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/gait/reference.10d",
+      "sha256": "646955321a674c2a42714a6efdce563bd1c2ca8a1a8a5c5343f435896f02c21d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/gait/reference.png",
+      "sha256": "3e31688f1f2dd5d98f3539c42fbf60e9089e26127729402182ab1d8dfabb3ecf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/whole-registered-optics/left-whole-base-intact-tissue.10d",
+      "sha256": "ee8789412926df6b7e0d1e2453a8e272c839bfe9429fafea26118ad53c9a8558"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/whole-registered-optics/left-whole-base-intact-tissue.json",
+      "sha256": "bbfd62f02a719382b1f48343debbc3e2c1f5d14e3bc39aad22ed14119ed3ed03"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/whole-registered-optics/left-whole-base-intact-tissue.sdfb",
+      "sha256": "6e478d71ee01f0719e6321d354ff8054353969562d2838232884a720b34d17a9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/whole-registered-optics/right-whole-base-intact-tissue.10d",
+      "sha256": "97580aa99c6979bccd6555dbb5781878faa0be1abd6104c4d3527a93d1c6d4a8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/whole-registered-optics/right-whole-base-intact-tissue.json",
+      "sha256": "9ac5e1aa538528aeabd12a2fe57f7dc0bb08aa500f764c8f16f4fb9aaf003f72"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/whole-registered-optics/right-whole-base-intact-tissue.sdfb",
+      "sha256": "427e583ae8ab816a03b65235d0bf91dc51726adfb25dd15a1383fbb3f0a9ddb4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/whole-base-optical-registration.json",
+      "sha256": "7c115804f4546aa3ac04157bd0469a9b8429f59fc73ebba954e8069c14916432"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/combined-muscular-material-view.png",
+      "sha256": "f1ae342048beb7f2d68c08392601a34939439896b9de468ae0bd9168658c83ca"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/bilateral-foot-muscles.png",
+      "sha256": "835ee213eaee771c00c92c3493aafb3c9366d75d2c0acf45757510089e4c07bf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/osseous-reference-landmarks.png",
+      "sha256": "8d7bbb02f5c0c953b848d138e90fc5095233f5198dc73b823ca5db69cb0a570b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/whole-muscular-parts.png",
+      "sha256": "f1ae342048beb7f2d68c08392601a34939439896b9de468ae0bd9168658c83ca"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/dorsal.png",
+      "sha256": "f97625271663bd1d9809e4d636d9ac232f34008cb4262b50d3a9377c1ddb5230"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/plantar-1.png",
+      "sha256": "570c48f1f983d8ce9d0707ad94b446487c3ada59689187e2abf7330a84beed1d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/plantar-2.png",
+      "sha256": "9060174430a478ac1c0966046265f0f79695da9c2b93c6c4f7c63eebb403ec2a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/plantar-3.png",
+      "sha256": "39f9ce415515e44104ecd4428738eb02c669cd33f1bab863d86ee7562e9c0341"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/anatomical-views/plantar-4.png",
+      "sha256": "cdc45a4d5c5f4b142d7dc6c30d181b6b66ae4f4f81701839187ef01f185f6032"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-right-suprapatellar-recess.json",
+      "sha256": "8a031c67443b97fc7067c3058915b92ba1b066083d0384b3f26650860393fd18"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-suprapatellar-recess.10d",
+      "sha256": "d38e50390d626b5a67d9c3d2dedbc8b8cb1b095e4f9cca6f0cd471592be638cf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-suprapatellar-recess.sdfb",
+      "sha256": "d17a471a1723430d4bc20c4dc239314b5b7eb4517d29e46e5c3de7aadd88817b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-right-deep-infrapatellar-bursa.json",
+      "sha256": "07f7f4cddf909080d6a6819dc47f8167716432dea20469a30461bda8a9d343cb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-deep-infrapatellar-bursa.10d",
+      "sha256": "13f2ac04e964147c2e1fe471e3aaa3208e6c4c5bda39fefd44a2105fb6682b32"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-deep-infrapatellar-bursa.sdfb",
+      "sha256": "5b2adb315ee935256005d2e43af74fab265bb3fa61f16c7cb4f34fef4b3bb585"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-left-suprapatellar-recess.json",
+      "sha256": "cd242c661a8a204db0364635ce96f31c861c2d2961b1014daa8be7cf67d21428"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-suprapatellar-recess.10d",
+      "sha256": "1c09bf1928a9bdb66814d530a107347e9f8d5e31482db63f4c333e6df952ac72"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-suprapatellar-recess.sdfb",
+      "sha256": "6003cac2a1561eb9e12c990e406f3003aded9030e20dd9c6277e9db2b9b8d22c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-left-deep-infrapatellar-bursa.json",
+      "sha256": "4bb913bda387083e9ed064ab6fd7233bcf2e90c6716ec54269a14a611058afe2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-deep-infrapatellar-bursa.10d",
+      "sha256": "9c26732e1c8a937eb71a43d54b02a46c6591ed06f83ac09e2dd6b00660bcd88c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-deep-infrapatellar-bursa.sdfb",
+      "sha256": "9ebad5fa9663731258fb69c403007bd1b6141e57383794be10198dc0695d096d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-right-tibialis-posterior-sheath.json",
+      "sha256": "06e432893b4397373e4cb82241c73852c0037e7466bb67425306c6a43b2dd00c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-tibialis-posterior-sheath.10d",
+      "sha256": "ecdb51650d605a996a0d5ce1add0fbda30dfd4ed0fec51e6353dc9fce2043b1f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-tibialis-posterior-sheath.sdfb",
+      "sha256": "2e58673bb95894d21e188387fe32b0643aca0a92f02aaca75695a8b13742522f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-right-flexor-digitorum-longus-sheath.json",
+      "sha256": "ebe0770c7af1ae98d50a6bb7c3cd5b9ba77d9fd289d5510bb4b1e8a7f94a8695"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-flexor-digitorum-longus-sheath.10d",
+      "sha256": "ada768c245a293961a3fa80936a067dd57f4097a4664bba6edbc41c05e72fb2c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-flexor-digitorum-longus-sheath.sdfb",
+      "sha256": "165faff3a9f7be02a44f63208f831b8edc79b5ec4441cc497228d29dac804161"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-right-flexor-hallucis-longus-sheath.json",
+      "sha256": "a01d1b85f0bee81b2ea42816093b734f3d53739c8e0df8c9681f5f8c3dad747b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-flexor-hallucis-longus-sheath.10d",
+      "sha256": "50ee5e5a11b8f296e89e12a0d398c3343cb25eb7a9673b7f5d1288069b44e72b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-right-flexor-hallucis-longus-sheath.sdfb",
+      "sha256": "343214194bd5895c2177b7d608f0380eb05c08f4c680b96bf403e2170d1a0f38"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-left-tibialis-posterior-sheath.json",
+      "sha256": "d20ff728b72f7433d897eb1bb88ce3eac907be3bf4d801271940018c46f68243"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-tibialis-posterior-sheath.10d",
+      "sha256": "af52f638ff58200add855c363f5529a5f34e6e282d772212739eb0ec9c3a052d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-tibialis-posterior-sheath.sdfb",
+      "sha256": "864a6881d3d2361feb3dda8c964d341b45152e8f765d62f808a0389416456b10"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-left-flexor-digitorum-longus-sheath.json",
+      "sha256": "c474826bceb1a48be75e0caaa6c0cc4b3bacac542670749f4cfd097659471c6c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-flexor-digitorum-longus-sheath.10d",
+      "sha256": "dc8b84dbb7fa1c2ca67a7470fabd2b855db05b9512a3df496a5c883343d4a719"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-flexor-digitorum-longus-sheath.sdfb",
+      "sha256": "f598b97a064c3da57f6a464fcaf634b27eaab87ad411322005689755534c5bdb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-axial-left-flexor-hallucis-longus-sheath.json",
+      "sha256": "944b9453f30efd2efc40cd1d534895886f7947702e003c2bb7f7e3f2dd36f9d6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-flexor-hallucis-longus-sheath.10d",
+      "sha256": "736a72451f0b0bef679af9b94d9d4d7b554e787e080135838f2fc7462fbeaaff"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-axial-left-flexor-hallucis-longus-sheath.sdfb",
+      "sha256": "83f4b1d86765273a671acd323ead2c9779b46af88c672167792ed74297d8b336"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-foot-transverse-right-intact-plantar-filling.json",
+      "sha256": "00a36a18b706b65a25ad7773327ecbeb672ec7999dbf25974e9453261bbf7082"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-foot-transverse-right-intact-plantar-filling.10d",
+      "sha256": "224cf6f51e2688b611ce98f67652caae4e51d3b2513b40eaeba7300751e21799"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-foot-transverse-right-intact-plantar-filling.sdfb",
+      "sha256": "427e583ae8ab816a03b65235d0bf91dc51726adfb25dd15a1383fbb3f0a9ddb4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-foot-transverse-right-exposed-plantar-central-interface.json",
+      "sha256": "a1e9eae4b94e88372d8878eb45ee28bbf964f7402b6d7a666178f0a2897254f0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-foot-transverse-right-exposed-plantar-central-interface.10d",
+      "sha256": "416effc4998c3282b1d8b9743ec13263802e5819eff0f22d506e2a1f0e56a0fa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-foot-transverse-right-exposed-plantar-central-interface.sdfb",
+      "sha256": "64a54c4185fb88da3923d302927266c86e5f0fdd1a887e2da4843df9f899f74b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-foot-transverse-left-intact-plantar-filling.json",
+      "sha256": "dac3120498157024c18fe6e0d7d185d05b9c68edafffc9a35abfb3e85aa920cf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-foot-transverse-left-intact-plantar-filling.10d",
+      "sha256": "78ff4e05e4171411c21b2fa53366a57fd2c02fdb17ddaa80f2e48044da260e87"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-foot-transverse-left-intact-plantar-filling.sdfb",
+      "sha256": "6e478d71ee01f0719e6321d354ff8054353969562d2838232884a720b34d17a9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/offset-foot-transverse-left-exposed-plantar-central-interface.json",
+      "sha256": "c7c86055b55f5bf54868847024b6d75ba5705e2cc204d61debcda9b3246c37bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-foot-transverse-left-exposed-plantar-central-interface.10d",
+      "sha256": "8063c16726cf1ad9458f7a9c6cfa969bb6eadfa98f9b33da83260effd113c20b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/registered/offset-foot-transverse-left-exposed-plantar-central-interface.sdfb",
+      "sha256": "e76cc23088a25ef90dd572009eed1da2add72f0514ee285edd3c01e3ced2af13"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/coronal-gluteal-thigh-crural-foot.json",
+      "sha256": "096b4383b4b8aa26a7ca93285de4d75e5929348846c3e01ac1da3b4daafb21c7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/sagittal-patellar-achilles-plantar-aponeurosis.json",
+      "sha256": "32b1f2737a413956193cf5a956566ea9e1319ad422071e54b143ace256e8fdf1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/axial-midfoot-four-plantar-layers.json",
+      "sha256": "65c6af7a1d121e4bf64f50b70ce337d003f3be5663e97f7fa65c84c513592c18"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/sections/foot-transverse-four-plantar-depths.json",
+      "sha256": "bc26533b29d7528b09595a69313df00feda726e8ad9864dd9f46b9d6672d66f5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/assembly_evidence.py",
+      "sha256": "5206994f40a0ce8e21e91b5816b5075e4aec191fbdf9398783da814cab3b8140"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/attachments.py",
+      "sha256": "54115259a230593cbad655971248931c8d624a8ee7b7eef3f64f0da5b94562f2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/audit_geometry.py",
+      "sha256": "823e2fb336e89aa69a611614d70a7c80028fc171d2350ba0ee35667b8fda11fe"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/author.py",
+      "sha256": "f9469b7c895d760be369ff34f2680c45010907cb92d9a6b6d7a8375628f54e3f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/cavities.py",
+      "sha256": "33ecaef3aebbfb7c778180471ec8031e76b4e42ffd5ba03628121c136dc10c14"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/collision_chart.py",
+      "sha256": "449eab423be2f4c001955cdf998b6eba86be74db78bd961aafb5bd311b1c0ed8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/crossings.py",
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/finish_m.py",
+      "sha256": "137e8778eb6019db5f49dd6d0cde3b06f89707e55188b64272b43748372bafa3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/finish_n.py",
+      "sha256": "d7a3adaadd03ce482f3abbfc52547acfafd2d8239c2b567eb97661c5af1a06d0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/full_base_intact.py",
+      "sha256": "236fb59fdcdb241664d0f02c6c4f1c23aff47b915741a08dcab90bfcd330df27"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/gait_pose.py",
+      "sha256": "1b49b5bffa4c1de833f7208861ae5bee9a28fecc2ef016eb8e5a4bcb40e39067"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/gait_shading_proof.py",
+      "sha256": "14d4e7941f54bcacfb4cc2591e0609369672236261111dade2fb880c3a207310"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/layer_proof.py",
+      "sha256": "a418a30b70b2497b5f6a96556228aebdb9854008eb729a568de0d558419b43e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/local_proof.py",
+      "sha256": "e00f528d25840f7495e77344707c711519ef5210186d518521fe68385d3e730b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/local_sources.py",
+      "sha256": "4cff06bec1051c9b81c7a4cbf9b757bf9b96d89e5a5e2c879ea99326337c7c77"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/material_view.py",
+      "sha256": "e21ce0c1a529f6b51a8d7e8dc31af83d8e360efb460b1db0d52a0174050992eb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/native_cap_replay.py",
+      "sha256": "bacf54023ded90f5515f0d4d320de3ff279b6fc9c0e9630d46656622c014f03c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/pair_sites.py",
+      "sha256": "33b390386ef8d1de189b3628f596687ad520d6e1bc60bb6c3e763e38d22a76cc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/plantar_registration.py",
+      "sha256": "a3684ceafca25e13d77b56f0bfc255af77b90903e73fd6a6669a50e1cc6aace3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/primary.py",
+      "sha256": "9739694281a0c8f3d0aef7d73fb9ba3202994f14caa63af62b46f27308fa1bf5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/primary_chart.py",
+      "sha256": "1c7135baafeb1ffc3a775bdff9a43b8d71c93d39bd74e4315cb0c29400fbce69"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/profiles.py",
+      "sha256": "dc2e155d0d32b96ce187ee3535052559870726b9ed998bd614e342c3271acb8e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/profile_partition.py",
+      "sha256": "6f0063c9082dbecc20b07f038d32b5e61292da2433c90ce0a50d1cc514d92d30"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/release.py",
+      "sha256": "d0961e2eab7a515754a2cf5a4026e3f803d1cfda163de71a3b46212d9c321737"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/retinacula.py",
+      "sha256": "8686e81bf6ef7d952c32ea9d3b485ebc08b570ffb1f22546a40a4a9683a3641f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/rig_review.py",
+      "sha256": "66e5cdcc7882d40cb603e25c9128f9590c3d211d95c9a54476285743ad81e455"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/seam_proof.py",
+      "sha256": "e8ac16a5cd36f5ad4e156eb7127809f38188e54906c4be5ca6114bbe426aaf6d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/sections.py",
+      "sha256": "aa303c1b7a7801f57d342e3327abe28bc0d85a2e73012e75d6389bf475731750"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/semantics.py",
+      "sha256": "193d7941fb8c9d731b51b05760c0762dd08c6529089953591a1981d77064436f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/shading_registration.py",
+      "sha256": "770e5c6fc4e88ccd16d662700511e4c0d1e5e8109db5d3ec6c86601f196f51b3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/signed_graph.py",
+      "sha256": "cb2f351a87e07f802922e980fd25b30318e499e3d29f190ffdc1d0875fa7da99"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/smooth_native.py",
+      "sha256": "6d99ab1fe1e08bd4f83e07e28dd5e17cd4c1661eccae9e1fe0a5e5c949bbff13"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/stratify_geometry.py",
+      "sha256": "4dde34109c9850184f7f7c377c6c5a9c35c6b3d9e486b8493b954eb94ab51d51"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/topology.py",
+      "sha256": "0ea5d71fcacb81be89ce2110c67bcfda24b25027e9ae52599cee82bc444d2789"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/whole_registration.py",
+      "sha256": "9918a3ea5c37deb80db6c6c712ffe1bfc7b53f6d6c9026966aff566829a64aa1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/whole-integrated-n.vibe",
+      "sha256": "602f68b410bb2e36f8c3896ba9e20ee8c19b1d9870746d51eae2f6fd8338dd0b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/mounted-n.vibe",
+      "sha256": "bb5476da1dd423843d35aa23eec3a7eb58aafefc38a00bcb07b55440243850eb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/whole-optics-n-final.vibe",
+      "sha256": "a882a77f20b2eb74e44ecd556789fc8e9fe45830bc706438b44aa2cf7f5248d0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/gait-n-native.vibe",
+      "sha256": "cea1061bbee1ba2e03c23b1f10e671ce11550273f7e40b9fcc36e947dbf0ae03"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/material-view-n.vibe",
+      "sha256": "1b0a47447da3c2749a61234139d1a74f77486133965d6b7969d1c7eaf85b6803"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/whole-intact-n.vibe",
+      "sha256": "293b8c5e55ae1bfb476544b9ad72d5ab7f006ad8d15f48ecdca5f7cd611795d8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/local-bursa-left-b.vibe",
+      "sha256": "9808ce5fa04edcaff6481fe9ec178235d7216a067d6507ccfc5e320dca4a6f9b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/local-bursa-right-b.vibe",
+      "sha256": "6ffe0d90f72dc94666c505040890cac8639e5dcc4122387d5650ed7df8611e25"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/local-plantar-left-c.vibe",
+      "sha256": "4b1c21f41a71ca255de1aaf24b5bbcdf05272cddca13dfeab2711f920d34657e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/local-plantar-right-c.vibe",
+      "sha256": "89f6e5c8c1e5999bab200967aa1b7be61c3635508a108c7b8a7c8775276fc07e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/local-sheath-left-b.vibe",
+      "sha256": "5300353bc1ffb3783d8893bccf65f3a24569627f8faedcbf5bda028722ac0428"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/authoring/local-sheath-right-b.vibe",
+      "sha256": "de899d6a0b6e0a57fb773357c034ac95b876a60b65d6a1eeccea85e238e41517"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-lower-complete-foot-r3/canonical/export/verification/active-composition.json",
+      "sha256": "86112ff285c8e0823aa335f91e7101f3303725002d12b8fd70d76b99abe13c12"
+    }
+  ]
+}
